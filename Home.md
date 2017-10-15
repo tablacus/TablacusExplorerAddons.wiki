@@ -6,3 +6,4 @@ Welcome to the Tablacus Explorer Add-ons wiki!
 * [Filter bar](https://github.com/tablacus/TablacusExplorerAddons/wiki/filterbar)
 * [Forward](https://github.com/tablacus/TablacusExplorerAddons/wiki/forward)
 * [Key](https://github.com/tablacus/TablacusExplorerAddons/wiki/key)
+* [Main menu](https://github.com/tablacus/TablacusExplorerAddons/wiki/mainmenu)
