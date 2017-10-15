@@ -7,3 +7,4 @@ Welcome to the Tablacus Explorer Add-ons wiki!
 * [Forward](https://github.com/tablacus/TablacusExplorerAddons/wiki/forward)
 * [Key](https://github.com/tablacus/TablacusExplorerAddons/wiki/key)
 * [Main menu](https://github.com/tablacus/TablacusExplorerAddons/wiki/mainmenu)
+* [Mouse](https://github.com/tablacus/TablacusExplorerAddons/wiki/mouse)
