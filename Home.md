@@ -8,4 +8,5 @@ Welcome to the Tablacus Explorer Add-ons wiki!
 * [Key](https://github.com/tablacus/TablacusExplorerAddons/wiki/key)
 * [Main menu](https://github.com/tablacus/TablacusExplorerAddons/wiki/mainmenu)
 * [Mouse](https://github.com/tablacus/TablacusExplorerAddons/wiki/mouse)
+* [Tabs](https://github.com/tablacus/TablacusExplorerAddons/wiki/treeview)
 * [Tree view](https://github.com/tablacus/TablacusExplorerAddons/wiki/treeview)
