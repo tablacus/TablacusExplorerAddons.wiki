@@ -1,3 +1,4 @@
-Welcome to the TablacusExplorerAddons wiki!
+Welcome to the TablacusExplorer Add-ons wiki!
 
-* [Address bar](https://github.com/tablacus/TablacusExplorerAddons/wiki/addressbar)
+* [Address Bar](https://github.com/tablacus/TablacusExplorerAddons/wiki/addressbar)
+* [Back](https://github.com/tablacus/TablacusExplorerAddons/wiki/back)
