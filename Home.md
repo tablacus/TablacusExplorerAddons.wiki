@@ -11,5 +11,6 @@ Welcome to the Tablacus Explorer Add-ons wiki!
 * [Tabs](https://github.com/tablacus/TablacusExplorerAddons/wiki/treeview)
 * [Toolbar](https://github.com/tablacus/TablacusExplorerAddons/wiki/toolbar)
 * [Tree view](https://github.com/tablacus/TablacusExplorerAddons/wiki/treeview)
+* [Up](https://github.com/tablacus/TablacusExplorerAddons/wiki/up)
 
 [wiki images](https://github.com/tablacus/TablacusExplorerAddons/issues/21)
