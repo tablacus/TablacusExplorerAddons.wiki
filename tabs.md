@@ -3,4 +3,4 @@
 
 Similar Add-ons
 
-* Tab plus
+* [Tab plus](https://github.com/tablacus/TablacusExplorerAddons/wiki/tabplus)
