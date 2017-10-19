@@ -1,18 +1,23 @@
 Welcome to the Tablacus Explorer Add-ons wiki!
 
-* [Address bar](https://github.com/tablacus/TablacusExplorerAddons/wiki/addressbar)
-* [Back](https://github.com/tablacus/TablacusExplorerAddons/wiki/back)
-* [Badge](https://github.com/tablacus/TablacusExplorerAddons/wiki/badge)
-* [Extract](https://github.com/tablacus/TablacusExplorerAddons/wiki/extract)
-* [Filter bar](https://github.com/tablacus/TablacusExplorerAddons/wiki/filterbar)
-* [Forward](https://github.com/tablacus/TablacusExplorerAddons/wiki/forward)
-* [Key](https://github.com/tablacus/TablacusExplorerAddons/wiki/key)
-* [Main menu](https://github.com/tablacus/TablacusExplorerAddons/wiki/mainmenu)
-* [Mouse](https://github.com/tablacus/TablacusExplorerAddons/wiki/mouse)
-* [Tab plus](https://github.com/tablacus/TablacusExplorerAddons/wiki/tabplus)
-* [Tabs](https://github.com/tablacus/TablacusExplorerAddons/wiki/treeview)
-* [Toolbar](https://github.com/tablacus/TablacusExplorerAddons/wiki/toolbar)
-* [Tree view](https://github.com/tablacus/TablacusExplorerAddons/wiki/treeview)
-* [Up](https://github.com/tablacus/TablacusExplorerAddons/wiki/up)
+* Bars
+  * [Address bar](https://github.com/tablacus/TablacusExplorerAddons/wiki/addressbar)
+  * [Filter bar](https://github.com/tablacus/TablacusExplorerAddons/wiki/filterbar)
+  * [Main menu](https://github.com/tablacus/TablacusExplorerAddons/wiki/mainmenu)
+  * [Tool bar](https://github.com/tablacus/TablacusExplorerAddons/wiki/toolbar)
+* Buttons
+  * [Back](https://github.com/tablacus/TablacusExplorerAddons/wiki/back)
+  * [Forward](https://github.com/tablacus/TablacusExplorerAddons/wiki/forward)
+  * [Up](https://github.com/tablacus/TablacusExplorerAddons/wiki/up)
+* Tabs
+  * [Tab plus](https://github.com/tablacus/TablacusExplorerAddons/wiki/tabplus)
+  * [Tabs](https://github.com/tablacus/TablacusExplorerAddons/wiki/treeview)
+* View
+  * [Tree view](https://github.com/tablacus/TablacusExplorerAddons/wiki/treeview)
+* Etc.
+  * [Badge](https://github.com/tablacus/TablacusExplorerAddons/wiki/badge)
+  * [Extract](https://github.com/tablacus/TablacusExplorerAddons/wiki/extract)
+  * [Key](https://github.com/tablacus/TablacusExplorerAddons/wiki/key)
+  * [Mouse](https://github.com/tablacus/TablacusExplorerAddons/wiki/mouse)
 
 [wiki images](https://github.com/tablacus/TablacusExplorerAddons/issues/21)
