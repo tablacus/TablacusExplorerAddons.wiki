@@ -12,10 +12,11 @@ Welcome to the Tablacus Explorer Add-ons wiki!
 * Tabs
   * [Tab plus](https://github.com/tablacus/TablacusExplorerAddons/wiki/tabplus)
   * [Tabs](https://github.com/tablacus/TablacusExplorerAddons/wiki/treeview)
+* Appearance
+  * [Badge](https://github.com/tablacus/TablacusExplorerAddons/wiki/badge)
 * View
   * [Tree view](https://github.com/tablacus/TablacusExplorerAddons/wiki/treeview)
 * Etc.
-  * [Badge](https://github.com/tablacus/TablacusExplorerAddons/wiki/badge)
   * [Extract](https://github.com/tablacus/TablacusExplorerAddons/wiki/extract)
   * [Key](https://github.com/tablacus/TablacusExplorerAddons/wiki/key)
   * [Mouse](https://github.com/tablacus/TablacusExplorerAddons/wiki/mouse)
