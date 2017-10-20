@@ -6,7 +6,9 @@ Welcome to the Tablacus Explorer Add-ons wiki!
 * [Filter bar](https://github.com/tablacus/TablacusExplorerAddons/wiki/filterbar)
 * [Main menu](https://github.com/tablacus/TablacusExplorerAddons/wiki/mainmenu)
 * [Tool bar](https://github.com/tablacus/TablacusExplorerAddons/wiki/toolbar)
-* Buttons
+
+**Buttons**
+
 * [Back](https://github.com/tablacus/TablacusExplorerAddons/wiki/back)
 * [Forward](https://github.com/tablacus/TablacusExplorerAddons/wiki/forward)
 * [Up](https://github.com/tablacus/TablacusExplorerAddons/wiki/up)
