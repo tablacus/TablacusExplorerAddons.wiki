@@ -17,6 +17,7 @@ Welcome to the Tablacus Explorer Add-ons wiki!
 
 * [Tab plus](https://github.com/tablacus/TablacusExplorerAddons/wiki/tabplus)
 * [Tabs](https://github.com/tablacus/TablacusExplorerAddons/wiki/treeview)
+* [Tab groups](https://github.com/tablacus/TablacusExplorerAddons/wiki/tabgroups)
 
 ## List view
 
