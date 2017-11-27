@@ -22,6 +22,7 @@ Welcome to the Tablacus Explorer Add-ons wiki!
 ## List view
 
 * [Badge](https://github.com/tablacus/TablacusExplorerAddons/wiki/badge)
+* [Remember folder view settings](https://github.com/tablacus/TablacusExplorerAddons/wiki/remember)
 
 ## View
 
