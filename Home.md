@@ -23,6 +23,9 @@ Welcome to the Tablacus Explorer Add-ons wiki!
 
 * [Badge](https://github.com/tablacus/TablacusExplorerAddons/wiki/badge)
 * [Remember folder view settings](https://github.com/tablacus/TablacusExplorerAddons/wiki/remember)
+* [Stripes lite](https://github.com/tablacus/TablacusExplorerAddons/wiki/stripeslite)
+* [No emphasis](https://github.com/tablacus/TablacusExplorerAddons/wiki/noemphasis)
+* [Gridlines](https://github.com/tablacus/TablacusExplorerAddons/wiki/Gridlines)
 
 ## View
 
