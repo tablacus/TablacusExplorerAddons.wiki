@@ -1,0 +1,9 @@
+# Stripes lite
+
+Display alternating stripes in the background when the detail view.
+
+![Stripes lite](https://user-images.githubusercontent.com/5156977/33268647-59d3415e-d3c1-11e7-9044-91074e2e01ec.png)
+
+**Please install the add-on 'No emphasis' if the sort column is inappropriate.**
+
+![image](https://user-images.githubusercontent.com/5156977/33268703-88f35cb2-d3c1-11e7-93ef-0b5504235292.png)
