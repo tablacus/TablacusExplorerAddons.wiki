@@ -11,14 +11,14 @@ Welcome to the Tablacus Explorer Add-ons wiki!
 * [Link bar](https://github.com/tablacus/TablacusExplorerAddons/wiki/linkbar)
 * [Simple Tool bar](https://github.com/tablacus/TablacusExplorerAddons/wiki/simpletoolbar)
 
-## Bars
+## Navigation
 * [Address bar](https://github.com/tablacus/TablacusExplorerAddons/wiki/addressbar)
-* [Filter bar](https://github.com/tablacus/TablacusExplorerAddons/wiki/filterbar)
-
-## Buttons
 * [Back](https://github.com/tablacus/TablacusExplorerAddons/wiki/back)
 * [Forward](https://github.com/tablacus/TablacusExplorerAddons/wiki/forward)
 * [Up](https://github.com/tablacus/TablacusExplorerAddons/wiki/up)
+
+## Filter, Search and Select
+* [Filter bar](https://github.com/tablacus/TablacusExplorerAddons/wiki/filterbar)
 
 ## Tabs
 * [Tab plus](https://github.com/tablacus/TablacusExplorerAddons/wiki/tabplus)
