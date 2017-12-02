@@ -10,7 +10,13 @@ XP style
 
 ![Address bar (XP style)](https://user-images.githubusercontent.com/5156977/31580130-015b921c-b182-11e7-8159-9f1d2582e9f8.png)
 
-Similar Add-ons
+## Function
+Breadcrumbs address bar
+
+## Note
+Can be customized to classic style
+
+## Similar Add-ons
 
 * Simple Address Bar
 * Inner Address Bar
