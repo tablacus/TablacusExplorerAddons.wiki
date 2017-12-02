@@ -4,27 +4,28 @@ Welcome to the Tablacus Explorer Add-ons wiki!
 * [Key](https://github.com/tablacus/TablacusExplorerAddons/wiki/key)
 * [Mouse](https://github.com/tablacus/TablacusExplorerAddons/wiki/mouse)
 
-## Bars
+## Command Bars
+* [Main menu](https://github.com/tablacus/TablacusExplorerAddons/wiki/mainmenu)
+* [Main menu button](https://github.com/tablacus/TablacusExplorerAddons/wiki/mainmenubutton)
+* [Tool bar](https://github.com/tablacus/TablacusExplorerAddons/wiki/toolbar)
+* [Link bar](https://github.com/tablacus/TablacusExplorerAddons/wiki/linkbar)
+* [Simple Tool bar](https://github.com/tablacus/TablacusExplorerAddons/wiki/simpletoolbar)
 
+## Bars
 * [Address bar](https://github.com/tablacus/TablacusExplorerAddons/wiki/addressbar)
 * [Filter bar](https://github.com/tablacus/TablacusExplorerAddons/wiki/filterbar)
-* [Main menu](https://github.com/tablacus/TablacusExplorerAddons/wiki/mainmenu)
-* [Tool bar](https://github.com/tablacus/TablacusExplorerAddons/wiki/toolbar)
 
 ## Buttons
-
 * [Back](https://github.com/tablacus/TablacusExplorerAddons/wiki/back)
 * [Forward](https://github.com/tablacus/TablacusExplorerAddons/wiki/forward)
 * [Up](https://github.com/tablacus/TablacusExplorerAddons/wiki/up)
 
 ## Tabs
-
 * [Tab plus](https://github.com/tablacus/TablacusExplorerAddons/wiki/tabplus)
 * [Tabs](https://github.com/tablacus/TablacusExplorerAddons/wiki/treeview)
 * [Tab groups](https://github.com/tablacus/TablacusExplorerAddons/wiki/tabgroups)
 
 ## List view
-
 * [Badge](https://github.com/tablacus/TablacusExplorerAddons/wiki/badge)
 * [Remember folder view settings](https://github.com/tablacus/TablacusExplorerAddons/wiki/remember)
 * [Stripes lite](https://github.com/tablacus/TablacusExplorerAddons/wiki/stripeslite)
@@ -32,11 +33,9 @@ Welcome to the Tablacus Explorer Add-ons wiki!
 * [Gridlines](https://github.com/tablacus/TablacusExplorerAddons/wiki/Gridlines)
 
 ## View
-
 * [Tree view](https://github.com/tablacus/TablacusExplorerAddons/wiki/treeview)
 
 ## Etc.
-
 * [Extract](https://github.com/tablacus/TablacusExplorerAddons/wiki/extract)
 
 _[wiki images](https://github.com/tablacus/TablacusExplorerAddons/issues/21)_
