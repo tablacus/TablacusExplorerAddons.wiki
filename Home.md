@@ -1,5 +1,9 @@
 Welcome to the Tablacus Explorer Add-ons wiki!
 
+## Input Devices
+* [Key](https://github.com/tablacus/TablacusExplorerAddons/wiki/key)
+* [Mouse](https://github.com/tablacus/TablacusExplorerAddons/wiki/mouse)
+
 ## Bars
 
 * [Address bar](https://github.com/tablacus/TablacusExplorerAddons/wiki/addressbar)
@@ -34,7 +38,8 @@ Welcome to the Tablacus Explorer Add-ons wiki!
 ## Etc.
 
 * [Extract](https://github.com/tablacus/TablacusExplorerAddons/wiki/extract)
-* [Key](https://github.com/tablacus/TablacusExplorerAddons/wiki/key)
-* [Mouse](https://github.com/tablacus/TablacusExplorerAddons/wiki/mouse)
 
 _[wiki images](https://github.com/tablacus/TablacusExplorerAddons/issues/21)_
+
+_Special thanks to [ccfs](https://github.com/ccfs)_
+https://github.com/tablacus/TablacusExplorer/issues/117
