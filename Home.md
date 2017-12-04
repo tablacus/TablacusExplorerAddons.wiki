@@ -16,6 +16,14 @@ Welcome to the Tablacus Explorer Add-ons wiki!
 * [Back](https://github.com/tablacus/TablacusExplorerAddons/wiki/back)
 * [Forward](https://github.com/tablacus/TablacusExplorerAddons/wiki/forward)
 * [Up](https://github.com/tablacus/TablacusExplorerAddons/wiki/up)
+* [Drive Bar](https://github.com/tablacus/TablacusExplorerAddons/wiki/drivebar)
+* [Drive button](https://github.com/tablacus/TablacusExplorerAddons/wiki/drivebutton)
+* [Folder button](https://github.com/tablacus/TablacusExplorerAddons/wiki/folderbutton)
+* [Simple Address Bar](https://github.com/tablacus/TablacusExplorerAddons/wiki/simpleaddressbar)
+* [Select tab](https://github.com/tablacus/TablacusExplorerAddons/wiki/selecttab)
+* [Undo Close Tab](https://github.com/tablacus/TablacusExplorerAddons/wiki/undoclosetab)
+* [Recently closed tabs](https://github.com/tablacus/TablacusExplorerAddons/wiki/recentlyclosedtabs)
+* [History](https://github.com/tablacus/TablacusExplorerAddons/wiki/history)
 
 ## Filter, Search and Select
 * [Filter bar](https://github.com/tablacus/TablacusExplorerAddons/wiki/filterbar)
