@@ -1,5 +1,7 @@
+# Mixed sort
+
 ## Function
-Mixed sort Command button to sort files and folders together (Windows sorts them separately).
+Command button to sort files and folders together (Windows sorts them separately).  
 You can sort by name or modified date, in ascending or descending order.
 
 ## Note
