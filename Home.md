@@ -25,6 +25,13 @@ Welcome to the Tablacus Explorer Add-ons wiki!
 * [Recently closed tabs](https://github.com/tablacus/TablacusExplorerAddons/wiki/recentlyclosedtabs)
 * [History](https://github.com/tablacus/TablacusExplorerAddons/wiki/history)
 
+## Working with Folders
+* [Refresh](https://github.com/tablacus/TablacusExplorerAddons/wiki/refresh)
+* [Mixed sort](https://github.com/tablacus/TablacusExplorerAddons/wiki/mixedsort)
+* [Total file size sort](https://github.com/tablacus/TablacusExplorerAddons/wiki/totalfilesizesort)
+* [Flat](https://github.com/tablacus/TablacusExplorerAddons/wiki/flat)
+* [Replace slow columns](https://github.com/tablacus/TablacusExplorerAddons/wiki/replaceslowcolumns)
+
 ## Filter, Search and Select
 * [Filter bar](https://github.com/tablacus/TablacusExplorerAddons/wiki/filterbar)
 
