@@ -40,6 +40,15 @@ Welcome to the Tablacus Explorer Add-ons wiki!
 
 ## Filter, Search and Select
 * [Filter bar](https://github.com/tablacus/TablacusExplorerAddons/wiki/filterbar)
+* [Filter list](https://github.com/tablacus/TablacusExplorerAddons/wiki/filterlist)
+* [Filter button](https://github.com/tablacus/TablacusExplorerAddons/wiki/filterbutton)
+* [Search bar](https://github.com/tablacus/TablacusExplorerAddons/wiki/searchbar)
+* [Everything](https://github.com/tablacus/TablacusExplorerAddons/wiki/everything)
+* [Find files](https://github.com/tablacus/TablacusExplorerAddons/wiki/findfiles)
+* [Empty folder](https://github.com/tablacus/TablacusExplorerAddons/wiki/emptyfolder)
+* [Wildcard Selection](https://github.com/tablacus/TablacusExplorerAddons/wiki/wildcardselect)
+* [Check box](https://github.com/tablacus/TablacusExplorerAddons/wiki/checkbox)
+* [Full Row Select Ex](https://github.com/tablacus/TablacusExplorerAddons/wiki/fullrowselectex)
 
 ## Tabs
 * [Tab plus](https://github.com/tablacus/TablacusExplorerAddons/wiki/tabplus)
