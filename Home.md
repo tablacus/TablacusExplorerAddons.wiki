@@ -32,6 +32,12 @@ Welcome to the Tablacus Explorer Add-ons wiki!
 * [Flat](https://github.com/tablacus/TablacusExplorerAddons/wiki/flat)
 * [Replace slow columns](https://github.com/tablacus/TablacusExplorerAddons/wiki/replaceslowcolumns)
 
+## Folder View
+* [Reset Columns](https://github.com/tablacus/TablacusExplorerAddons/wiki/resetcolumns)
+* [Remember folder view settings](https://github.com/tablacus/TablacusExplorerAddons/wiki/remember)
+* [Take over folder view settings](https://github.com/tablacus/TablacusExplorerAddons/wiki/takeoverfoldersettings)
+* [Folder settings](https://github.com/tablacus/TablacusExplorerAddons/wiki/foldersettings)
+
 ## Filter, Search and Select
 * [Filter bar](https://github.com/tablacus/TablacusExplorerAddons/wiki/filterbar)
 
@@ -42,7 +48,6 @@ Welcome to the Tablacus Explorer Add-ons wiki!
 
 ## List view
 * [Badge](https://github.com/tablacus/TablacusExplorerAddons/wiki/badge)
-* [Remember folder view settings](https://github.com/tablacus/TablacusExplorerAddons/wiki/remember)
 * [Stripes lite](https://github.com/tablacus/TablacusExplorerAddons/wiki/stripeslite)
 * [No emphasis](https://github.com/tablacus/TablacusExplorerAddons/wiki/noemphasis)
 * [Gridlines](https://github.com/tablacus/TablacusExplorerAddons/wiki/Gridlines)
@@ -52,6 +57,10 @@ Welcome to the Tablacus Explorer Add-ons wiki!
 
 ## Etc.
 * [Extract](https://github.com/tablacus/TablacusExplorerAddons/wiki/extract)
+
+
+***
+
 
 _[wiki images](https://github.com/tablacus/TablacusExplorerAddons/issues/21)_
 
