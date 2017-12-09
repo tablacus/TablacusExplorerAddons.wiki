@@ -64,6 +64,14 @@ Welcome to the Tablacus Explorer Add-ons wiki!
 * [Clipboard history](https://github.com/tablacus/TablacusExplorerAddons/wiki/clipboardhistory)
 * [Clipboard Copy](https://github.com/tablacus/TablacusExplorerAddons/wiki/cbcopy)
 
+## File Operations
+* [Multi process](https://github.com/tablacus/TablacusExplorerAddons/wiki/multiprocess)
+* [Multi Thread](https://github.com/tablacus/TablacusExplorerAddons/wiki/multithread)
+* [Rename Dialog Box](https://github.com/tablacus/TablacusExplorerAddons/wiki/renamedialogbox)
+* [Delete](https://github.com/tablacus/TablacusExplorerAddons/wiki/delete)
+* [Empty Recycle Bin](https://github.com/tablacus/TablacusExplorerAddons/wiki/emptyrecyclebin)
+* [Move content up](https://github.com/tablacus/TablacusExplorerAddons/wiki/movecontentup)
+
 ## Tabs
 * [Tab plus](https://github.com/tablacus/TablacusExplorerAddons/wiki/tabplus)
 * [Tabs](https://github.com/tablacus/TablacusExplorerAddons/wiki/treeview)
