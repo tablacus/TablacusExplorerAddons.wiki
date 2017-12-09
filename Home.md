@@ -50,6 +50,12 @@ Welcome to the Tablacus Explorer Add-ons wiki!
 * [Check box](https://github.com/tablacus/TablacusExplorerAddons/wiki/checkbox)
 * [Full Row Select Ex](https://github.com/tablacus/TablacusExplorerAddons/wiki/fullrowselectex)
 
+## Statistics
+* [Status Bar](https://github.com/tablacus/TablacusExplorerAddons/wiki/statusbar)
+* [Count bar](https://github.com/tablacus/TablacusExplorerAddons/wiki/countbar)
+* [Size status bar](https://github.com/tablacus/TablacusExplorerAddons/wiki/sizestatus)
+* [Full path bar](https://github.com/tablacus/TablacusExplorerAddons/wiki/fullpathbar)
+
 ## Tabs
 * [Tab plus](https://github.com/tablacus/TablacusExplorerAddons/wiki/tabplus)
 * [Tabs](https://github.com/tablacus/TablacusExplorerAddons/wiki/treeview)
