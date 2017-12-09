@@ -56,6 +56,14 @@ Welcome to the Tablacus Explorer Add-ons wiki!
 * [Size status bar](https://github.com/tablacus/TablacusExplorerAddons/wiki/sizestatus)
 * [Full path bar](https://github.com/tablacus/TablacusExplorerAddons/wiki/fullpathbar)
 
+## Clipboard
+* [Cut](https://github.com/tablacus/TablacusExplorerAddons/wiki/cut)
+* [Copy](https://github.com/tablacus/TablacusExplorerAddons/wiki/copy)
+* [Paste](https://github.com/tablacus/TablacusExplorerAddons/wiki/paste)
+* [Clipboard](https://github.com/tablacus/TablacusExplorerAddons/wiki/clipboard)
+* [Clipboard history](https://github.com/tablacus/TablacusExplorerAddons/wiki/clipboardhistory)
+* [Clipboard Copy](https://github.com/tablacus/TablacusExplorerAddons/wiki/cbcopy)
+
 ## Tabs
 * [Tab plus](https://github.com/tablacus/TablacusExplorerAddons/wiki/tabplus)
 * [Tabs](https://github.com/tablacus/TablacusExplorerAddons/wiki/treeview)
