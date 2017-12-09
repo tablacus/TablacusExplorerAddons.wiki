@@ -76,6 +76,17 @@ Welcome to the Tablacus Explorer Add-ons wiki!
 * [Tab plus](https://github.com/tablacus/TablacusExplorerAddons/wiki/tabplus)
 * [Tabs](https://github.com/tablacus/TablacusExplorerAddons/wiki/treeview)
 * [Tab groups](https://github.com/tablacus/TablacusExplorerAddons/wiki/tabgroups)
+* [Tab design](https://github.com/tablacus/TablacusExplorerAddons/wiki/tabdesign)
+* [Change Tab Color](https://github.com/tablacus/TablacusExplorerAddons/wiki/tabcolor)
+* [Tab color plus](https://github.com/tablacus/TablacusExplorerAddons/wiki/tabcolorplus)
+* [Tab Drive Name](https://github.com/tablacus/TablacusExplorerAddons/wiki/tabdrivename)
+* [Tab Parent Folder Name](https://github.com/tablacus/TablacusExplorerAddons/wiki/tabparentname)
+* [Name the Tab](https://github.com/tablacus/TablacusExplorerAddons/wiki/tabname)
+* [Tab position](https://github.com/tablacus/TablacusExplorerAddons/wiki/tabposition)
+* [Locked tabs top](https://github.com/tablacus/TablacusExplorerAddons/wiki/lockedtabstop)
+* [New Tab](https://github.com/tablacus/TablacusExplorerAddons/wiki/newtab)
+* [Close duplicate tabs](https://github.com/tablacus/TablacusExplorerAddons/wiki/closeduplicatetabs)
+* [Prevent Duplicate Tabs](https://github.com/tablacus/TablacusExplorerAddons/wiki/preventduplicatetabs)
 
 ## List view
 * [Badge](https://github.com/tablacus/TablacusExplorerAddons/wiki/badge)
