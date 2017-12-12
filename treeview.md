@@ -8,4 +8,4 @@ Command button to show or hide the folder tree
 To customize the folder tree, choose "Tools > Options > Tree" and "Tools > Options > Tree > Root". Restart TE to take effect.
 
 ## Simular Add-ons
-* [Side tree view](https://github.com/tablacus/TablacusExplorerAddons/wiki/sizetreeview)
+* [Side tree view](https://github.com/tablacus/TablacusExplorerAddons/wiki/sidetreeview)
