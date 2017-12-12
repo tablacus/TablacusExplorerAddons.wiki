@@ -24,6 +24,7 @@ Welcome to the Tablacus Explorer Add-ons wiki!
 * [Undo Close Tab](https://github.com/tablacus/TablacusExplorerAddons/wiki/undoclosetab)
 * [Recently closed tabs](https://github.com/tablacus/TablacusExplorerAddons/wiki/recentlyclosedtabs)
 * [History](https://github.com/tablacus/TablacusExplorerAddons/wiki/history)
+* [Speed Dial](https://github.com/tablacus/TablacusExplorerAddons/wiki/speeddial)
 
 ## Working with Folders
 * [Refresh](https://github.com/tablacus/TablacusExplorerAddons/wiki/refresh)
