@@ -84,6 +84,14 @@ Welcome to the Tablacus Explorer Add-ons wiki!
 * [Side tree view](https://github.com/tablacus/TablacusExplorerAddons/wiki/sidetreeview)
 * [Disable Tree Drop](https://github.com/tablacus/TablacusExplorerAddons/wiki/disabletreedrop)
 
+## Favorites
+* [Favorites](https://github.com/tablacus/TablacusExplorerAddons/wiki/favorites)
+* [Add to Favorites](https://github.com/tablacus/TablacusExplorerAddons/wiki/addfavorites)
+* [Add all tabs to favorites](https://github.com/tablacus/TablacusExplorerAddons/wiki/addtabs2fav)
+* [Horizontal Favorites bar](https://github.com/tablacus/TablacusExplorerAddons/wiki/favbar)
+* [Favorites bar](https://github.com/tablacus/TablacusExplorerAddons/wiki/favoritesbar)
+* [Favorites Open in a New Tab](https://github.com/tablacus/TablacusExplorerAddons/wiki/favoritesnewtab)
+
 ## Tabs
 * [Tab plus](https://github.com/tablacus/TablacusExplorerAddons/wiki/tabplus)
 * [Tabs](https://github.com/tablacus/TablacusExplorerAddons/wiki/treeview)
