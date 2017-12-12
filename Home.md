@@ -79,6 +79,11 @@ Welcome to the Tablacus Explorer Add-ons wiki!
 * [Change the Date modified](https://github.com/tablacus/TablacusExplorerAddons/wiki/touch)
 * [Change the Time Stamp](https://github.com/tablacus/TablacusExplorerAddons/wiki/touchex)
 
+## Folder Tree
+* [Tree view](https://github.com/tablacus/TablacusExplorerAddons/wiki/treeview)
+* [Side tree view](https://github.com/tablacus/TablacusExplorerAddons/wiki/sidetreeview)
+* [Disable Tree Drop](https://github.com/tablacus/TablacusExplorerAddons/wiki/disabletreedrop)
+
 ## Tabs
 * [Tab plus](https://github.com/tablacus/TablacusExplorerAddons/wiki/tabplus)
 * [Tabs](https://github.com/tablacus/TablacusExplorerAddons/wiki/treeview)
@@ -100,9 +105,6 @@ Welcome to the Tablacus Explorer Add-ons wiki!
 * [Stripes lite](https://github.com/tablacus/TablacusExplorerAddons/wiki/stripeslite)
 * [No emphasis](https://github.com/tablacus/TablacusExplorerAddons/wiki/noemphasis)
 * [Gridlines](https://github.com/tablacus/TablacusExplorerAddons/wiki/Gridlines)
-
-## View
-* [Tree view](https://github.com/tablacus/TablacusExplorerAddons/wiki/treeview)
 
 ## Etc.
 * [Extract](https://github.com/tablacus/TablacusExplorerAddons/wiki/extract)
