@@ -26,18 +26,18 @@ Welcome to the Tablacus Explorer Add-ons wiki!
 * [History](https://github.com/tablacus/TablacusExplorerAddons/wiki/history)
 * [Speed Dial](https://github.com/tablacus/TablacusExplorerAddons/wiki/speeddial)
 
+## Folder View
+* [Reset Columns](https://github.com/tablacus/TablacusExplorerAddons/wiki/resetcolumns)
+* [Remember folder view settings](https://github.com/tablacus/TablacusExplorerAddons/wiki/remember)
+* [Take over folder view settings](https://github.com/tablacus/TablacusExplorerAddons/wiki/takeoverfoldersettings)
+* [Folder settings](https://github.com/tablacus/TablacusExplorerAddons/wiki/foldersettings)
+
 ## Working with Folders
 * [Refresh](https://github.com/tablacus/TablacusExplorerAddons/wiki/refresh)
 * [Mixed sort](https://github.com/tablacus/TablacusExplorerAddons/wiki/mixedsort)
 * [Total file size sort](https://github.com/tablacus/TablacusExplorerAddons/wiki/totalfilesizesort)
 * [Flat](https://github.com/tablacus/TablacusExplorerAddons/wiki/flat)
 * [Replace slow columns](https://github.com/tablacus/TablacusExplorerAddons/wiki/replaceslowcolumns)
-
-## Folder View
-* [Reset Columns](https://github.com/tablacus/TablacusExplorerAddons/wiki/resetcolumns)
-* [Remember folder view settings](https://github.com/tablacus/TablacusExplorerAddons/wiki/remember)
-* [Take over folder view settings](https://github.com/tablacus/TablacusExplorerAddons/wiki/takeoverfoldersettings)
-* [Folder settings](https://github.com/tablacus/TablacusExplorerAddons/wiki/foldersettings)
 
 ## Filter, Search and Select
 * [Filter bar](https://github.com/tablacus/TablacusExplorerAddons/wiki/filterbar)
@@ -72,6 +72,12 @@ Welcome to the Tablacus Explorer Add-ons wiki!
 * [Delete](https://github.com/tablacus/TablacusExplorerAddons/wiki/delete)
 * [Empty Recycle Bin](https://github.com/tablacus/TablacusExplorerAddons/wiki/emptyrecyclebin)
 * [Move content up](https://github.com/tablacus/TablacusExplorerAddons/wiki/movecontentup)
+
+## File Information
+* [Properties](https://github.com/tablacus/TablacusExplorerAddons/wiki/properties)
+* [Change the Attributes](https://github.com/tablacus/TablacusExplorerAddons/wiki/attributes)
+* [Change the Date modified](https://github.com/tablacus/TablacusExplorerAddons/wiki/touch)
+* [Change the Time Stamp](https://github.com/tablacus/TablacusExplorerAddons/wiki/touchex)
 
 ## Tabs
 * [Tab plus](https://github.com/tablacus/TablacusExplorerAddons/wiki/tabplus)
