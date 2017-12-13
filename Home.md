@@ -95,7 +95,6 @@ Welcome to the Tablacus Explorer Add-ons wiki!
 ## Tabs
 * [Tab plus](https://github.com/tablacus/TablacusExplorerAddons/wiki/tabplus)
 * [Tabs](https://github.com/tablacus/TablacusExplorerAddons/wiki/treeview)
-* [Tab groups](https://github.com/tablacus/TablacusExplorerAddons/wiki/tabgroups)
 * [Tab design](https://github.com/tablacus/TablacusExplorerAddons/wiki/tabdesign)
 * [Change Tab Color](https://github.com/tablacus/TablacusExplorerAddons/wiki/tabcolor)
 * [Tab color plus](https://github.com/tablacus/TablacusExplorerAddons/wiki/tabcolorplus)
@@ -124,6 +123,18 @@ Welcome to the Tablacus Explorer Add-ons wiki!
 * [Inner Filter bar](https://github.com/tablacus/TablacusExplorerAddons/wiki/innerfilterbar)
 * [Inner Search bar](https://github.com/tablacus/TablacusExplorerAddons/wiki/innersearchbar)
 
+## Workspaces
+* [Tab groups](https://github.com/tablacus/TablacusExplorerAddons/wiki/tabgroups)
+
+## Links
+* [Folder list menu](https://github.com/tablacus/TablacusExplorerAddons/wiki/folderlistmenu)
+* [Clip folder](https://github.com/tablacus/TablacusExplorerAddons/wiki/clipfolder)
+
+## Image
+* [Preview](https://github.com/tablacus/TablacusExplorerAddons/wiki/preview)
+* [Archive image](https://github.com/tablacus/TablacusExplorerAddons/wiki/archiveimage)
+* [Menu Image](https://github.com/tablacus/TablacusExplorerAddons/wiki/menuimage)
+* [Tooltip preview](https://github.com/tablacus/TablacusExplorerAddons/wiki/tooltippreview)
 
 ## List view
 * [Badge](https://github.com/tablacus/TablacusExplorerAddons/wiki/badge)
