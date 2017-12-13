@@ -108,6 +108,23 @@ Welcome to the Tablacus Explorer Add-ons wiki!
 * [Close duplicate tabs](https://github.com/tablacus/TablacusExplorerAddons/wiki/closeduplicatetabs)
 * [Prevent Duplicate Tabs](https://github.com/tablacus/TablacusExplorerAddons/wiki/preventduplicatetabs)
 
+## Panes
+* [Split](https://github.com/tablacus/TablacusExplorerAddons/wiki/split)
+* [Split3](https://github.com/tablacus/TablacusExplorerAddons/wiki/split3)
+* [Split6](https://github.com/tablacus/TablacusExplorerAddons/wiki/split6)
+* [Switch to next pane](https://github.com/tablacus/TablacusExplorerAddons/wiki/switchpane)
+* [Inactive pane](https://github.com/tablacus/TablacusExplorerAddons/wiki/inactivepane)
+* [Inner Breadcrumbs Address Bar](https://github.com/tablacus/TablacusExplorerAddons/wiki/innerbreadcrumbsaddressbar)
+* [Inner Address Bar](https://github.com/tablacus/TablacusExplorerAddons/wiki/inneraddressbar)
+* [Inner Back](https://github.com/tablacus/TablacusExplorerAddons/wiki/innerback)
+* [Inner Forward](https://github.com/tablacus/TablacusExplorerAddons/wiki/innerforward)
+* [Inner Up](https://github.com/tablacus/TablacusExplorerAddons/wiki/innerup)
+* [Inner Refresh](https://github.com/tablacus/TablacusExplorerAddons/wiki/innerrefresh)
+* [Inner New folder](https://github.com/tablacus/TablacusExplorerAddons/wiki/innernewfolder)
+* [Inner Filter bar](https://github.com/tablacus/TablacusExplorerAddons/wiki/innerfilterbar)
+* [Inner Search bar](https://github.com/tablacus/TablacusExplorerAddons/wiki/innersearchbar)
+
+
 ## List view
 * [Badge](https://github.com/tablacus/TablacusExplorerAddons/wiki/badge)
 * [Stripes lite](https://github.com/tablacus/TablacusExplorerAddons/wiki/stripeslite)
