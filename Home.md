@@ -136,6 +136,11 @@ Welcome to the Tablacus Explorer Add-ons wiki!
 * [Menu Image](https://github.com/tablacus/TablacusExplorerAddons/wiki/menuimage)
 * [Tooltip preview](https://github.com/tablacus/TablacusExplorerAddons/wiki/tooltippreview)
 
+## Labels
+* [Label](https://github.com/tablacus/TablacusExplorerAddons/wiki/label)
+* [Label button](https://github.com/tablacus/TablacusExplorerAddons/wiki/labelbutton)
+* [Label groups](https://github.com/tablacus/TablacusExplorerAddons/wiki/labelgroups)
+
 ## List view
 * [Badge](https://github.com/tablacus/TablacusExplorerAddons/wiki/badge)
 * [Stripes lite](https://github.com/tablacus/TablacusExplorerAddons/wiki/stripeslite)
