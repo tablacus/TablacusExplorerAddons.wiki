@@ -141,6 +141,14 @@ Welcome to the Tablacus Explorer Add-ons wiki!
 * [Label button](https://github.com/tablacus/TablacusExplorerAddons/wiki/labelbutton)
 * [Label groups](https://github.com/tablacus/TablacusExplorerAddons/wiki/labelgroups)
 
+## Highlight
+* [Color labels](https://github.com/tablacus/TablacusExplorerAddons/wiki/colorlabels)
+* [Colored with extension](https://github.com/tablacus/TablacusExplorerAddons/wiki/extensioncolor)
+* [Colored with modify date](https://github.com/tablacus/TablacusExplorerAddons/wiki/modifydatecolor)
+* [Colored with access date](https://github.com/tablacus/TablacusExplorerAddons/wiki/accessdatecolor)
+* [Colored with create date](https://github.com/tablacus/TablacusExplorerAddons/wiki/createdatecolor)
+* [Colored with attributes](https://github.com/tablacus/TablacusExplorerAddons/wiki/attributescolor)
+
 ## List view
 * [Badge](https://github.com/tablacus/TablacusExplorerAddons/wiki/badge)
 * [Stripes lite](https://github.com/tablacus/TablacusExplorerAddons/wiki/stripeslite)
@@ -150,9 +158,7 @@ Welcome to the Tablacus Explorer Add-ons wiki!
 ## Etc.
 * [Extract](https://github.com/tablacus/TablacusExplorerAddons/wiki/extract)
 
-
 ***
-
 
 _[wiki images](https://github.com/tablacus/TablacusExplorerAddons/issues/21)_
 
