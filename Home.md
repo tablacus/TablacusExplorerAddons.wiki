@@ -149,6 +149,13 @@ Welcome to the Tablacus Explorer Add-ons wiki!
 * [Colored with create date](https://github.com/tablacus/TablacusExplorerAddons/wiki/createdatecolor)
 * [Colored with attributes](https://github.com/tablacus/TablacusExplorerAddons/wiki/attributescolor)
 
+## Icon Replacement
+* [Extension icon changer](https://github.com/tablacus/TablacusExplorerAddons/wiki/extensionicon)
+* [Path icon changer](https://github.com/tablacus/TablacusExplorerAddons/wiki/pathicon)
+* [Filter icon changer](https://github.com/tablacus/TablacusExplorerAddons/wiki/filtericon)
+* [Icon Changer](https://github.com/tablacus/TablacusExplorerAddons/wiki/iconchanger)
+
+
 ## List view
 * [Badge](https://github.com/tablacus/TablacusExplorerAddons/wiki/badge)
 * [Stripes lite](https://github.com/tablacus/TablacusExplorerAddons/wiki/stripeslite)
