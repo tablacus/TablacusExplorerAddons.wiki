@@ -10,3 +10,6 @@ details view
 Please install an add-on [No emphasis](https://github.com/tablacus/TablacusExplorerAddons/wiki/noemphasis) if the sort column is inappropriate like this.
 
 ![image](https://user-images.githubusercontent.com/5156977/33268703-88f35cb2-d3c1-11e7-93ef-0b5504235292.png)
+
+## Simular Add-ons
+* [Stripes](https://github.com/tablacus/TablacusExplorerAddons/wiki/stripes)
