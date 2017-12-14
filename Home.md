@@ -170,6 +170,10 @@ Welcome to the Tablacus Explorer Add-ons wiki!
 * [Badge](https://github.com/tablacus/TablacusExplorerAddons/wiki/badge)
 * [No emphasis](https://github.com/tablacus/TablacusExplorerAddons/wiki/noemphasis)
 
+## Fine Tuning
+* [To the top in the drag](https://github.com/tablacus/TablacusExplorerAddons/wiki/dragtop)
+* [No infotip](https://github.com/tablacus/TablacusExplorerAddons/wiki/noinfotip)
+
 ## Etc.
 * [Extract](https://github.com/tablacus/TablacusExplorerAddons/wiki/extract)
 
