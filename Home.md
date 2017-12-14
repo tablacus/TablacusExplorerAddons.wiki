@@ -182,7 +182,22 @@ Welcome to the Tablacus Explorer Add-ons wiki!
 * [Save custom colors](https://github.com/tablacus/TablacusExplorerAddons/wiki/savecustcolors)
 * [Add-on switcher](https://github.com/tablacus/TablacusExplorerAddons/wiki/addonswitcher)
 
-## Etc.
+## Ease of Access
+* [Systray](https://github.com/tablacus/TablacusExplorerAddons/wiki/tasktray)
+* [Hot Key](https://github.com/tablacus/TablacusExplorerAddons/wiki/hotkey)
+
+## Tools
+* [Control Panel Button](https://github.com/tablacus/TablacusExplorerAddons/wiki/controlpanelbutton)
+* [Run](https://github.com/tablacus/TablacusExplorerAddons/wiki/run)
+* [Retouch](https://github.com/tablacus/TablacusExplorerAddons/wiki/retouch)
+
+## Developer
+* [System folder](https://github.com/tablacus/TablacusExplorerAddons/wiki/systemfolders)
+
+## Fix
+* [Open Control Panel in Explorer](https://github.com/tablacus/TablacusExplorerAddons/wiki/opencpinexp)
+* [Right key next](https://github.com/tablacus/TablacusExplorerAddons/wiki/rightkeynext)
+* [Fix selection on sort](https://github.com/tablacus/TablacusExplorerAddons/wiki/fixselection)
 * [Extract](https://github.com/tablacus/TablacusExplorerAddons/wiki/extract)
 
 ***
