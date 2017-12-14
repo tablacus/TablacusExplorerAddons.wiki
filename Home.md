@@ -174,6 +174,14 @@ Welcome to the Tablacus Explorer Add-ons wiki!
 * [To the top in the drag](https://github.com/tablacus/TablacusExplorerAddons/wiki/dragtop)
 * [No infotip](https://github.com/tablacus/TablacusExplorerAddons/wiki/noinfotip)
 
+## Automation
+* [Startup settings](https://github.com/tablacus/TablacusExplorerAddons/wiki/startup)
+* [Restart](https://github.com/tablacus/TablacusExplorerAddons/wiki/restart)
+* [Auto restart](https://github.com/tablacus/TablacusExplorerAddons/wiki/autorestart)
+* [Auto save](https://github.com/tablacus/TablacusExplorerAddons/wiki/autosave)
+* [Save custom colors](https://github.com/tablacus/TablacusExplorerAddons/wiki/savecustcolors)
+* [Add-on switcher](https://github.com/tablacus/TablacusExplorerAddons/wiki/addonswitcher)
+
 ## Etc.
 * [Extract](https://github.com/tablacus/TablacusExplorerAddons/wiki/extract)
 
