@@ -155,12 +155,20 @@ Welcome to the Tablacus Explorer Add-ons wiki!
 * [Filter icon changer](https://github.com/tablacus/TablacusExplorerAddons/wiki/filtericon)
 * [Icon Changer](https://github.com/tablacus/TablacusExplorerAddons/wiki/iconchanger)
 
-
-## List view
-* [Badge](https://github.com/tablacus/TablacusExplorerAddons/wiki/badge)
-* [Stripes lite](https://github.com/tablacus/TablacusExplorerAddons/wiki/stripeslite)
-* [No emphasis](https://github.com/tablacus/TablacusExplorerAddons/wiki/noemphasis)
+## Application Appearance
+* [Title bar](https://github.com/tablacus/TablacusExplorerAddons/wiki/titlebar)
+* [Hide Title bar](https://github.com/tablacus/TablacusExplorerAddons/wiki/hidetitlebar)
+* [Folder Icon](https://github.com/tablacus/TablacusExplorerAddons/wiki/foldericon)
+* [Application Icon](https://github.com/tablacus/TablacusExplorerAddons/wiki/appicon)
+* [Font settings](https://github.com/tablacus/TablacusExplorerAddons/wiki/font)
+* [Color](https://github.com/tablacus/TablacusExplorerAddons/wiki/color)
+* [List width](https://github.com/tablacus/TablacusExplorerAddons/wiki/listwidth)
+* [Fast list mode](https://github.com/tablacus/TablacusExplorerAddons/wiki/fastlistmode)
 * [Gridlines](https://github.com/tablacus/TablacusExplorerAddons/wiki/Gridlines)
+* [Stripes](https://github.com/tablacus/TablacusExplorerAddons/wiki/stripes)
+* [Stripes lite](https://github.com/tablacus/TablacusExplorerAddons/wiki/stripeslite)
+* [Badge](https://github.com/tablacus/TablacusExplorerAddons/wiki/badge)
+* [No emphasis](https://github.com/tablacus/TablacusExplorerAddons/wiki/noemphasis)
 
 ## Etc.
 * [Extract](https://github.com/tablacus/TablacusExplorerAddons/wiki/extract)
