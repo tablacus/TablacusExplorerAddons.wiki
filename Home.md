@@ -3,6 +3,7 @@ Welcome to the Tablacus Explorer Add-ons wiki!
 ## Input Devices
 * [Key](https://github.com/tablacus/TablacusExplorerAddons/wiki/key)
 * [Mouse](https://github.com/tablacus/TablacusExplorerAddons/wiki/mouse)
+* [Long press](https://github.com/tablacus/TablacusExplorerAddons/wiki/longpress)
 
 ## Command Bars
 * [Main menu](https://github.com/tablacus/TablacusExplorerAddons/wiki/mainmenu)
@@ -136,7 +137,8 @@ Welcome to the Tablacus Explorer Add-ons wiki!
 * [Menu Image](https://github.com/tablacus/TablacusExplorerAddons/wiki/menuimage)
 * [Tooltip preview](https://github.com/tablacus/TablacusExplorerAddons/wiki/tooltippreview)
 
-## Labels
+## Ranking and Labels
+* [Badge](https://github.com/tablacus/TablacusExplorerAddons/wiki/badge)
 * [Label](https://github.com/tablacus/TablacusExplorerAddons/wiki/label)
 * [Label button](https://github.com/tablacus/TablacusExplorerAddons/wiki/labelbutton)
 * [Label groups](https://github.com/tablacus/TablacusExplorerAddons/wiki/labelgroups)
@@ -167,12 +169,15 @@ Welcome to the Tablacus Explorer Add-ons wiki!
 * [Gridlines](https://github.com/tablacus/TablacusExplorerAddons/wiki/Gridlines)
 * [Stripes](https://github.com/tablacus/TablacusExplorerAddons/wiki/stripes)
 * [Stripes lite](https://github.com/tablacus/TablacusExplorerAddons/wiki/stripeslite)
-* [Badge](https://github.com/tablacus/TablacusExplorerAddons/wiki/badge)
 * [No emphasis](https://github.com/tablacus/TablacusExplorerAddons/wiki/noemphasis)
+* [User style sheet](https://github.com/tablacus/TablacusExplorerAddons/wiki/usercss)
 
 ## Fine Tuning
 * [To the top in the drag](https://github.com/tablacus/TablacusExplorerAddons/wiki/dragtop)
 * [No infotip](https://github.com/tablacus/TablacusExplorerAddons/wiki/noinfotip)
+* [Quickly open menus](https://github.com/tablacus/TablacusExplorerAddons/wiki/quickmenu)
+* [Notepad alternative](https://github.com/tablacus/TablacusExplorerAddons/wiki/notepadalternative)
+* [Replace Command](https://github.com/tablacus/TablacusExplorerAddons/wiki/replacecommand)
 
 ## Automation
 * [Startup settings](https://github.com/tablacus/TablacusExplorerAddons/wiki/startup)
