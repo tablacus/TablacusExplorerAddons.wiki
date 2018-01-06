@@ -191,6 +191,11 @@ Welcome to the Tablacus Explorer Add-ons wiki!
 * [Systray](https://github.com/tablacus/TablacusExplorerAddons/wiki/tasktray)
 * [Hot Key](https://github.com/tablacus/TablacusExplorerAddons/wiki/hotkey)
 
+## Replace Windows Explorer
+* [Shell execute hook](https://github.com/tablacus/TablacusExplorerAddons/wiki/shellexecutehook)
+* [Open Instead](https://github.com/tablacus/TablacusExplorerAddons/wiki/openinstead)
+* [Import Explorer](https://github.com/tablacus/TablacusExplorerAddons/wiki/importexplorer)
+
 ## Tools
 * [Control Panel Button](https://github.com/tablacus/TablacusExplorerAddons/wiki/controlpanelbutton)
 * [Run](https://github.com/tablacus/TablacusExplorerAddons/wiki/run)
