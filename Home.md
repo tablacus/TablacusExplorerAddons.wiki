@@ -205,6 +205,13 @@ Welcome to the Tablacus Explorer Add-ons wiki!
 * [Run](https://github.com/tablacus/TablacusExplorerAddons/wiki/run)
 * [Retouch](https://github.com/tablacus/TablacusExplorerAddons/wiki/retouch)
 
+## File system
+* [Total Commander File System Plug-in](Total Commander File System Plug-in)
+
+## Compressed file
+* [Total Commander Packer Plug-in](https://github.com/tablacus/TablacusExplorerAddons/wiki/wcx)
+* [Common Archivers Library](https://github.com/tablacus/TablacusExplorerAddons/wiki/cal)
+
 ## Developer
 * [System folder](https://github.com/tablacus/TablacusExplorerAddons/wiki/systemfolders)
 
