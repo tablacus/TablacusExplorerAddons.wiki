@@ -6,8 +6,8 @@
 Use external Susie plug-ins.
 
 ## Note
-- TE32: 32bit plug-ins(*.spi) is required.
-- TE64: 64bit plug-ins(*.sph) is required.
+- TE32: 32bit plug-ins(*.spi) are required.
+- TE64: 64bit plug-ins(*.sph) are required.
 
 ## Another add-on or [application] required
 - [Susie](http://www.digitalpad.co.jp/~takechin/download.html#spi)
