@@ -136,6 +136,10 @@ Welcome to the Tablacus Explorer Add-ons wiki!
 * [Archive image](https://github.com/tablacus/TablacusExplorerAddons/wiki/archiveimage)
 * [Menu Image](https://github.com/tablacus/TablacusExplorerAddons/wiki/menuimage)
 * [Tooltip preview](https://github.com/tablacus/TablacusExplorerAddons/wiki/tooltippreview)
+* [Thumbnail plus](https://github.com/tablacus/TablacusExplorerAddons/wiki/thumbplus)
+* [Susie Plug-in](https://github.com/tablacus/TablacusExplorerAddons/wiki/spi)
+* [Thumbnail engine](https://github.com/tablacus/TablacusExplorerAddons/wiki/thumbnailengine)
+* [ADS Thumbnail](https://github.com/tablacus/TablacusExplorerAddons/wiki/adsthumb)
 
 ## Ranking and Labels
 * [Badge](https://github.com/tablacus/TablacusExplorerAddons/wiki/badge)
@@ -209,10 +213,3 @@ Welcome to the Tablacus Explorer Add-ons wiki!
 * [Right key next](https://github.com/tablacus/TablacusExplorerAddons/wiki/rightkeynext)
 * [Fix selection on sort](https://github.com/tablacus/TablacusExplorerAddons/wiki/fixselection)
 * [Extract](https://github.com/tablacus/TablacusExplorerAddons/wiki/extract)
-
-***
-
-_[wiki images](https://github.com/tablacus/TablacusExplorerAddons/issues/21)_
-
-_Special thanks to [ccfs](https://github.com/ccfs)_
-https://github.com/tablacus/TablacusExplorer/issues/117
