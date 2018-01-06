@@ -17,6 +17,7 @@
     - an application opens a folder in Windows Explorer
 
 ## Note
+- **This add-on uses the registry.**
 - TE needs not be running when it is invoked this way.
 -  You can still run Windows Explorer by other ways such as:
     - choose “Computer” from Start Menu
