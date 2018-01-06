@@ -139,7 +139,6 @@ Welcome to the Tablacus Explorer Add-ons wiki!
 * [Thumbnail plus](https://github.com/tablacus/TablacusExplorerAddons/wiki/thumbplus)
 * [Susie Plug-in](https://github.com/tablacus/TablacusExplorerAddons/wiki/spi)
 * [Thumbnail engine](https://github.com/tablacus/TablacusExplorerAddons/wiki/thumbnailengine)
-* [ADS Thumbnail](https://github.com/tablacus/TablacusExplorerAddons/wiki/adsthumb)
 
 ## Ranking and Labels
 * [Badge](https://github.com/tablacus/TablacusExplorerAddons/wiki/badge)
@@ -160,6 +159,7 @@ Welcome to the Tablacus Explorer Add-ons wiki!
 * [Path icon changer](https://github.com/tablacus/TablacusExplorerAddons/wiki/pathicon)
 * [Filter icon changer](https://github.com/tablacus/TablacusExplorerAddons/wiki/filtericon)
 * [Icon Changer](https://github.com/tablacus/TablacusExplorerAddons/wiki/iconchanger)
+* [ADS Thumbnail](https://github.com/tablacus/TablacusExplorerAddons/wiki/adsthumb)
 
 ## Application Appearance
 * [Title bar](https://github.com/tablacus/TablacusExplorerAddons/wiki/titlebar)
@@ -206,7 +206,7 @@ Welcome to the Tablacus Explorer Add-ons wiki!
 * [Retouch](https://github.com/tablacus/TablacusExplorerAddons/wiki/retouch)
 
 ## File system
-* [Total Commander File System Plug-in](Total Commander File System Plug-in)
+* [Total Commander File System Plug-in](https://github.com/tablacus/TablacusExplorerAddons/wiki/wfx)
 
 ## Compressed file
 * [Total Commander Packer Plug-in](https://github.com/tablacus/TablacusExplorerAddons/wiki/wcx)
