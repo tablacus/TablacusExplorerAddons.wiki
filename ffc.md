@@ -3,6 +3,12 @@
 ## Function
 Use Fire File Copy for any file/folder copy/move operation so that TE does not freeze during the operation
 
+## Another add-on or [application] required
+- [[File File Copy]](http://www.vector.co.jp/soft/winnt/util/se378224.html)
+
 ## Simular Add-ons
-* [Multi thread](https://github.com/tablacus/TablacusExplorerAddons/wiki/multithread)
 * [Multi process](https://github.com/tablacus/TablacusExplorerAddons/wiki/multiprocess)
+* [Multi Thread](https://github.com/tablacus/TablacusExplorerAddons/wiki/multithread)
+* [FastCopy](https://github.com/tablacus/TablacusExplorerAddons/wiki/fastcopy)
+* [TeraCopy](https://github.com/tablacus/TablacusExplorerAddons/wiki/teracopy)
+
