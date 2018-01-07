@@ -7,6 +7,7 @@ Use FastCopy for any file/folder copy/move/delete operation so that TE does not 
 - [[FastCopy]](https://ipmsg.org/tools/fastcopy.html.en)
 
 ## Simular Add-ons
-* [Multi thread](https://github.com/tablacus/TablacusExplorerAddons/wiki/multithread)
 * [Multi process](https://github.com/tablacus/TablacusExplorerAddons/wiki/multiprocess)
+* [Multi Thread](https://github.com/tablacus/TablacusExplorerAddons/wiki/multithread)
 * [Fire File Copy](https://github.com/tablacus/TablacusExplorerAddons/wiki/ffc)
+* [TeraCopy](https://github.com/tablacus/TablacusExplorerAddons/wiki/teracopy)
