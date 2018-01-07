@@ -69,6 +69,9 @@ Welcome to the Tablacus Explorer Add-ons wiki!
 ## File Operations
 * [Multi process](https://github.com/tablacus/TablacusExplorerAddons/wiki/multiprocess)
 * [Multi Thread](https://github.com/tablacus/TablacusExplorerAddons/wiki/multithread)
+* [FastCopy](https://github.com/tablacus/TablacusExplorerAddons/wiki/fastcopy)
+* [Fire File Copy](https://github.com/tablacus/TablacusExplorerAddons/wiki/ffc)
+* [TeraCopy](https://github.com/tablacus/TablacusExplorerAddons/wiki/teracopy)
 * [Rename Dialog Box](https://github.com/tablacus/TablacusExplorerAddons/wiki/renamedialogbox)
 * [Delete](https://github.com/tablacus/TablacusExplorerAddons/wiki/delete)
 * [Empty Recycle Bin](https://github.com/tablacus/TablacusExplorerAddons/wiki/emptyrecyclebin)
