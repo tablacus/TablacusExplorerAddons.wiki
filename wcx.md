@@ -8,4 +8,4 @@ Extend the compressed file using Total Commander Packer Plug-in.
 - TE64: 64bit plug-ins(*.wcx64) are required.
 
 ## Another add-on or [application] required
-- [Total Commander Plugins](https://www.ghisler.com/plugins.htm)
+- [[Total Commander Plugins]](https://www.ghisler.com/plugins.htm)
