@@ -28,29 +28,36 @@ Welcome to the Tablacus Explorer Add-ons wiki!
 * [Speed Dial](https://github.com/tablacus/TablacusExplorerAddons/wiki/speeddial)
 
 ## Folder View
-* [Reset Columns](https://github.com/tablacus/TablacusExplorerAddons/wiki/resetcolumns)
 * [Remember folder view settings](https://github.com/tablacus/TablacusExplorerAddons/wiki/remember)
 * [Take over folder view settings](https://github.com/tablacus/TablacusExplorerAddons/wiki/takeoverfoldersettings)
 * [Folder settings](https://github.com/tablacus/TablacusExplorerAddons/wiki/foldersettings)
+* [Reset Columns](https://github.com/tablacus/TablacusExplorerAddons/wiki/resetcolumns)
+* [Replace slow columns](https://github.com/tablacus/TablacusExplorerAddons/wiki/replaceslowcolumns)
 
 ## Working with Folders
 * [Refresh](https://github.com/tablacus/TablacusExplorerAddons/wiki/refresh)
 * [Mixed sort](https://github.com/tablacus/TablacusExplorerAddons/wiki/mixedsort)
 * [Total file size sort](https://github.com/tablacus/TablacusExplorerAddons/wiki/totalfilesizesort)
 * [Flat](https://github.com/tablacus/TablacusExplorerAddons/wiki/flat)
-* [Replace slow columns](https://github.com/tablacus/TablacusExplorerAddons/wiki/replaceslowcolumns)
+* [Single click activate fix](https://github.com/tablacus/TablacusExplorerAddons/wiki/singleclickactivate)
 
-## Filter, Search and Select
+## Filter
 * [Filter bar](https://github.com/tablacus/TablacusExplorerAddons/wiki/filterbar)
 * [Filter list](https://github.com/tablacus/TablacusExplorerAddons/wiki/filterlist)
 * [Filter button](https://github.com/tablacus/TablacusExplorerAddons/wiki/filterbutton)
+
+## Search
 * [Search bar](https://github.com/tablacus/TablacusExplorerAddons/wiki/searchbar)
 * [Everything](https://github.com/tablacus/TablacusExplorerAddons/wiki/everything)
 * [Find files](https://github.com/tablacus/TablacusExplorerAddons/wiki/findfiles)
 * [Empty folder](https://github.com/tablacus/TablacusExplorerAddons/wiki/emptyfolder)
+
+## Select
 * [Wildcard Selection](https://github.com/tablacus/TablacusExplorerAddons/wiki/wildcardselect)
 * [Check box](https://github.com/tablacus/TablacusExplorerAddons/wiki/checkbox)
 * [Full Row Select Ex](https://github.com/tablacus/TablacusExplorerAddons/wiki/fullrowselectex)
+* [Classic Style](https://github.com/tablacus/TablacusExplorerAddons/wiki/classicstyle)
+* [Disable Classic Style during Drag](https://github.com/tablacus/TablacusExplorerAddons/wiki/disableclassicdrag)
 
 ## Statistics
 * [Status Bar](https://github.com/tablacus/TablacusExplorerAddons/wiki/statusbar)
