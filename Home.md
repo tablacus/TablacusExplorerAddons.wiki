@@ -1,9 +1,10 @@
-Welcome to the Tablacus Explorer Add-ons wiki!
+Tablacus Explorer Add-ons by Category
 
 ## Input Devices
 * [Key](https://github.com/tablacus/TablacusExplorerAddons/wiki/key)
 * [Mouse](https://github.com/tablacus/TablacusExplorerAddons/wiki/mouse)
 * [Long press](https://github.com/tablacus/TablacusExplorerAddons/wiki/longpress)
+* [Auto Disable IME](https://github.com/tablacus/TablacusExplorerAddons/wiki/autodisableime)
 
 ## Command Bars
 * [Main menu](https://github.com/tablacus/TablacusExplorerAddons/wiki/mainmenu)
@@ -40,6 +41,7 @@ Welcome to the Tablacus Explorer Add-ons wiki!
 * [Total file size sort](https://github.com/tablacus/TablacusExplorerAddons/wiki/totalfilesizesort)
 * [Flat](https://github.com/tablacus/TablacusExplorerAddons/wiki/flat)
 * [Single click activate fix](https://github.com/tablacus/TablacusExplorerAddons/wiki/singleclickactivate)
+* [Right key next](https://github.com/tablacus/TablacusExplorerAddons/wiki/rightkeynext)
 
 ## Filter
 * [Filter bar](https://github.com/tablacus/TablacusExplorerAddons/wiki/filterbar)
@@ -170,6 +172,7 @@ Welcome to the Tablacus Explorer Add-ons wiki!
 * [Filter icon changer](https://github.com/tablacus/TablacusExplorerAddons/wiki/filtericon)
 * [Icon Changer](https://github.com/tablacus/TablacusExplorerAddons/wiki/iconchanger)
 * [ADS Thumbnail](https://github.com/tablacus/TablacusExplorerAddons/wiki/adsthumb)
+* [Overlay icon of nonexistent items](https://github.com/tablacus/TablacusExplorerAddons/wiki/nonexistentoverlay)
 
 ## Application Appearance
 * [Title bar](https://github.com/tablacus/TablacusExplorerAddons/wiki/titlebar)
@@ -193,7 +196,7 @@ Welcome to the Tablacus Explorer Add-ons wiki!
 * [Notepad alternative](https://github.com/tablacus/TablacusExplorerAddons/wiki/notepadalternative)
 * [Replace Command](https://github.com/tablacus/TablacusExplorerAddons/wiki/replacecommand)
 
-## Automation
+## Startup and Settings
 * [Startup settings](https://github.com/tablacus/TablacusExplorerAddons/wiki/startup)
 * [Restart](https://github.com/tablacus/TablacusExplorerAddons/wiki/restart)
 * [Auto restart](https://github.com/tablacus/TablacusExplorerAddons/wiki/autorestart)
@@ -227,6 +230,5 @@ Welcome to the Tablacus Explorer Add-ons wiki!
 
 ## Fix
 * [Open Control Panel in Explorer](https://github.com/tablacus/TablacusExplorerAddons/wiki/opencpinexp)
-* [Right key next](https://github.com/tablacus/TablacusExplorerAddons/wiki/rightkeynext)
 * [Fix selection on sort](https://github.com/tablacus/TablacusExplorerAddons/wiki/fixselection)
 * [Extract](https://github.com/tablacus/TablacusExplorerAddons/wiki/extract)
