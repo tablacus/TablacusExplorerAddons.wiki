@@ -10,8 +10,8 @@ Extend the image using GFL SDK.
 ## Another add-on or [application] required
 - [[GFL SDK v3.40 - XnView Software]](https://newsgroup.xnview.com/viewtopic.php?f=4&t=21686)
 
-If you want to see on the thumbnail view 
-- [Thumbnail plus](https://github.com/tablacus/TablacusExplorerAddons/wiki/thumbplus)
+Optional
+- [Thumbnail plus](https://github.com/tablacus/TablacusExplorerAddons/wiki/thumbplus) : Extended thumbnail image view.
 
 ## Option
 ![image](https://user-images.githubusercontent.com/5156977/35806047-7cc71e2e-0ac1-11e8-94e0-b4d1207affc8.png)
