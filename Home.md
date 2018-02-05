@@ -151,6 +151,7 @@ Tablacus Explorer Add-ons by Category
 * [Thumbnail plus](https://github.com/tablacus/TablacusExplorerAddons/wiki/thumbplus)
 * [Susie Plug-in](https://github.com/tablacus/TablacusExplorerAddons/wiki/spi)
 * [Thumbnail engine](https://github.com/tablacus/TablacusExplorerAddons/wiki/thumbnailengine)
+* [GFL SDK](https://github.com/tablacus/TablacusExplorerAddons/wiki/gflsdk)
 
 ## Ranking and Labels
 * [Badge](https://github.com/tablacus/TablacusExplorerAddons/wiki/badge)
