@@ -1,10 +1,7 @@
 # Thumbnail engine
 
 ## Function
-Use thumbnail engine in preview etc.
+Use thumbnail engine.
 
-## Note
-Shell extension thumbnail engine is required.
-
-## Another add-on or [application] required
+## Useful [application] for this add-on.
 - [SageThumbs](https://www.cherubicsoft.com/en/projects/sagethumbs)
