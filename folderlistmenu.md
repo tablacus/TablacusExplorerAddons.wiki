@@ -2,3 +2,20 @@
 
 ## Function
 Show a menu of folders listed in a text file
+
+## Settings
+
+When installing folder list menu "Folder list menu" is added to type.
+
+![Settings](https://github.com/tablacus/TablacusExplorerAddons/wiki/images/folderlistmenu/1.png)
+
+### Basic
+
+menu.cfu
+```
+C:\Program Files
+C:\Windows
+C:\Windows\System32
+```
+
+![Basic](https://github.com/tablacus/TablacusExplorerAddons/wiki/images/folderlistmenu/2.png)
