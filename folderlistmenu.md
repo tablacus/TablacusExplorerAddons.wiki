@@ -9,6 +9,8 @@ When installing folder list menu "Folder list menu" is added to type.
 
 ![Settings](https://github.com/tablacus/TablacusExplorerAddons/wiki/images/folderlistmenu/1.png)
 
+Specify a text file in which the folder list is stored as an option.
+
 ### Basic
 
 menu.cfu
