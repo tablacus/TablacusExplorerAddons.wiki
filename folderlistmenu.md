@@ -19,5 +19,16 @@ C:\Program Files
 C:\Windows
 C:\Windows\System32
 ```
-
 ![Basic](https://github.com/tablacus/TablacusExplorerAddons/wiki/images/folderlistmenu/2.png)
+
+### Display name
+
+menu.cfu
+```
+C:\Program Files
+#EXTINF:-,Windows folder
+C:\Windows
+System folder	C:\Windows\System32
+```
+
+![Basic](https://github.com/tablacus/TablacusExplorerAddons/wiki/images/folderlistmenu/3.png)
