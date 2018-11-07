@@ -19,7 +19,7 @@ C:\Program Files
 C:\Windows
 C:\Windows\System32
 ```
-![Basic](https://github.com/tablacus/TablacusExplorerAddons/wiki/images/folderlistmenu/2.png)
+![Display name](https://github.com/tablacus/TablacusExplorerAddons/wiki/images/folderlistmenu/2.png)
 
 ### Display name
 
@@ -32,3 +32,56 @@ System folder	C:\Windows\System32
 ```
 
 ![Basic](https://github.com/tablacus/TablacusExplorerAddons/wiki/images/folderlistmenu/3.png)
+
+### Hierarchical menu
+
+menu.cfu
+```
+C:\Program Files
+C:\Program Files
+#EXTINF:-,Windows/Windows folder
+C:\Windows
+Windows/System folder	C:\Windows\System32
+```
+![Hierarchical menu](https://github.com/tablacus/TablacusExplorerAddons/wiki/images/folderlistmenu/4.png)
+
+### Splitter
+
+menu.cfu
+```
+C:\Program Files
+-
+#EXTINF:-,Windows/Windows folder
+C:\Windows
+Windows/System folder	C:\Windows\System32
+```
+
+### Icon
+
+menu.cfu
+```
+#EXTIMG:C:\bin\te\menu\xf.png,16
+C:\Program Files
+#EXTIMG:...
+C:\
+```
+
+### Execute
+
+menu.cfu
+```
+`calc.exe`
+```
+
+### JavaScript
+
+menu.cfu
+
+```
+JavaScript javascript:alert(1);
+```
+
+```
+#EXTINF:-,JavaScript2
+javascript:alert("OK");
+```
