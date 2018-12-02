@@ -8,4 +8,4 @@ https://docs.microsoft.com/en-us/windows/desktop/api/winbase/nf-winbase-setdlldi
 
 ## Note
 
-In rare cases there are third party plugins that needs this.
+In rare cases there are third party plugins that need this.
