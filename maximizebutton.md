@@ -1,9 +1,9 @@
-# Close button
+# Maximize button
 
 ## Function
-Close and move the window.
+Maximize the window.
 
-![Grab button](https://github.com/tablacus/TablacusExplorerAddons/wiki/images/closebutton/1.png)
+![Maximize button](https://github.com/tablacus/TablacusExplorerAddons/wiki/images/closebutton/1.png)
 
 ## Related Add-ons
 
