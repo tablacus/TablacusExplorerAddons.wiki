@@ -177,7 +177,6 @@ Tablacus Explorer Add-ons by Category
 
 ## Application Appearance
 * [Title bar](https://github.com/tablacus/TablacusExplorerAddons/wiki/titlebar)
-* [Hide Title bar](https://github.com/tablacus/TablacusExplorerAddons/wiki/hidetitlebar)
 * [Folder Icon](https://github.com/tablacus/TablacusExplorerAddons/wiki/foldericon)
 * [Application Icon](https://github.com/tablacus/TablacusExplorerAddons/wiki/appicon)
 * [Font settings](https://github.com/tablacus/TablacusExplorerAddons/wiki/font)
@@ -189,6 +188,14 @@ Tablacus Explorer Add-ons by Category
 * [Stripes lite](https://github.com/tablacus/TablacusExplorerAddons/wiki/stripeslite)
 * [No emphasis](https://github.com/tablacus/TablacusExplorerAddons/wiki/noemphasis)
 * [User style sheet](https://github.com/tablacus/TablacusExplorerAddons/wiki/usercss)
+
+## Window
+* [Hide Title bar](https://github.com/tablacus/TablacusExplorerAddons/wiki/hidetitlebar)
+* [Grab bar](https://github.com/tablacus/TablacusExplorerAddons/wiki/grabbar)
+* [Grab button](https://github.com/tablacus/TablacusExplorerAddons/wiki/grabbutton)
+* [Close button](https://github.com/tablacus/TablacusExplorerAddons/wiki/closebutton)
+* [Maximize button](https://github.com/tablacus/TablacusExplorerAddons/wiki/maximizebutton)
+* [Minimize button](https://github.com/tablacus/TablacusExplorerAddons/wiki/minimizebutton)
 
 ## Fine Tuning
 * [To the top in the drag](https://github.com/tablacus/TablacusExplorerAddons/wiki/dragtop)
