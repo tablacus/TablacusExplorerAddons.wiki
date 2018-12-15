@@ -1,4 +1,4 @@
-# Fix selection on sort
+# Fix selection on sort and update dir
 
 ## Function
 Keep your selection after you sort a file list
