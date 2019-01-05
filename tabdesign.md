@@ -13,7 +13,7 @@ Customize the appearance of tabs
  - Selected Items - Currently active tab
  - Left - Tabs to the left of the currently active tab
  - Right - Tabs to the right of the currently active tab
- - New tab  - Tabs to the left of the currently active tab
+ - New tab  - Newly created tabs
  - Base - Background for the tab bar area
 
 ### Style
