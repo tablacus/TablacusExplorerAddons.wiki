@@ -24,6 +24,6 @@ Can be customized to classic style
 
 ## Similar Add-ons
 
-* Simple Address Bar
-* Inner Address Bar
-* Inner Breadcrumbs Address Bar
+* [Simple Address Bar](https://github.com/tablacus/TablacusExplorerAddons/wiki/simpleaddressbar)
+* [Inner Address Bar](https://github.com/tablacus/TablacusExplorerAddons/wiki/inneraddressbar)
+* [Inner Breadcrumbs Address Bar](https://github.com/tablacus/TablacusExplorerAddons/wiki/innerbreadcrumbsaddressbar)
