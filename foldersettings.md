@@ -13,7 +13,7 @@ Memorize listview settings and automatically restores them. A very powerfull hel
 - Don't forget to accept with Ok button on bottom.
 
 ## Note
-1. First set up a view for general file folders. Then set up the views for exceptions.
+1. First set up a view for general file folders (use `*` as filter). Then set up the views for exceptions.
 2. By default, TE adheres to the current view when you navigate. This add-on lets TE adhere to the rules you specified, regardless of the current view.
 
 ## Config file
