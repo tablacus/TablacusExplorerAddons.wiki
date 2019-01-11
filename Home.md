@@ -125,6 +125,7 @@ Tablacus Explorer Add-ons by Category
 * [Split3](https://github.com/tablacus/TablacusExplorerAddons/wiki/split3)
 * [Split6](https://github.com/tablacus/TablacusExplorerAddons/wiki/split6)
 * [Switch to next pane](https://github.com/tablacus/TablacusExplorerAddons/wiki/switchpane)
+* [Frame Pane](https://github.com/tablacus/TablacusExplorerAddons/wiki/framepane)
 * [Inactive pane](https://github.com/tablacus/TablacusExplorerAddons/wiki/inactivepane)
 * [Inner Breadcrumbs Address Bar](https://github.com/tablacus/TablacusExplorerAddons/wiki/innerbreadcrumbsaddressbar)
 * [Inner Address Bar](https://github.com/tablacus/TablacusExplorerAddons/wiki/inneraddressbar)
