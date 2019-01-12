@@ -17,6 +17,7 @@ user.css
 |`.breadcrumb`, |Breadcrumb bar both standalone and Inner Breadcrumb|
 |`.button`| Toolbar buttons (includes breadcrumbs clickable items) |
 |``|  |
+|`#MenuFavorites`|  |
 |`#toolbar`| Toolbar (See image below) |
 |`#ToolBar1Left`| Main top toolbar (File, Edit View, Favorites Tools, Help menus) |
 |`#ToolBar1Center`| Top toolbar centered (immediately right of File, Edit View, Favorites Tools, Help menus) |
@@ -65,3 +66,7 @@ user.css
 |`#Size`| Toolbar (See image below) |
 
 ![Toolbar locations](https://i.stack.imgur.com/q4X0U.png)
+
+#Examples
+
+ - Hiding the Favorites menu from main toolbar `#MenuFavorites { display: none; }`
