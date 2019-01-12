@@ -67,6 +67,6 @@ user.css
 
 ![Toolbar locations](https://i.stack.imgur.com/q4X0U.png)
 
-#Examples
+## Examples
 
  - Hiding the Favorites menu from main toolbar `#MenuFavorites { display: none; }`
