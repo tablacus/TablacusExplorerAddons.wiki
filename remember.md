@@ -7,9 +7,9 @@ Remember the view of each folder when you browse, like the default behavior of W
 ![Remember folder view settings](https://user-images.githubusercontent.com/5156977/33267568-505fe414-d3bd-11e7-9da6-de3e8bd5dbb0.png)
 
 ## Config file
-remember.xml
+`remember.xml`
 
-##Advanced
+## Advanced
 
 Options under advanced determine how properties columns references are saved.
 It is only relevant if you use Tablacus portably on different computers, share configurations across in different environments, or use it under multiple operating systems, otherwise it makes little difference.
