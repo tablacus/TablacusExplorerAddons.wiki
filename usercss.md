@@ -14,7 +14,7 @@ This add-on is for advanced users.
 | Selector | Effect|
 |-|-|
 |`.tab`, `.tab1`, `.tab#`| Tabs|
-|.activetab| Active tab|
+|`.activetab`| Active tab|
 |`.breadcrumb`, |Breadcrumb bar both standalone and Inner Breadcrumb|
 |`.button`| Toolbar buttons (includes breadcrumbs clickable items) |
 |``|  |
