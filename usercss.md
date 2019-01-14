@@ -9,7 +9,7 @@ This add-on is for advanced users.
 ## Config file
 `user.css`
 
-##Selectors
+## Selectors
 
 | Selector | Effect|
 |-|-|
