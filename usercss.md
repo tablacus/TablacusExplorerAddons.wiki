@@ -73,7 +73,8 @@ This add-on is for advanced users.
  - Hiding the Favorites menu from main toolbar `#MenuFavorites { display: none; }`
 
 ### Firefox-Like Tabs
-Firefox like rounded tabs 
+Firefox like rounded tabs
+
 Source (in Japanese): https://qiita.com/nocd5/items/af062f7b06d4cd3b8b18#%E5%A4%89%E6%9B%B4%E7%82%B9
 
 ![Firefox like Rounded Tabs](https://camo.qiitausercontent.com/8cac74f00cefcd7e1342add0dfe83ad0790c4e58/68747470733a2f2f71696974612d696d6167652d73746f72652e73332e616d617a6f6e6177732e636f6d2f302f35323439332f33626165353937612d356535302d353366652d616231352d3132366636353739333963372e706e67)
@@ -188,7 +189,8 @@ Source (in Japanese): https://qiita.com/nocd5/items/af062f7b06d4cd3b8b18#%E5%A4%
 }
 ```
 ### Chrome Like tabs
-Chrome like slanted tabs 
+Chrome like slanted tabs
+
 Source (in Japanese): https://qiita.com/nocd5/items/af062f7b06d4cd3b8b18#%E7%B5%90%E5%B1%80
 
 ![](https://camo.qiitausercontent.com/ac4fbc5fa6ca361be83f8c8f406eecc5341d0109/68747470733a2f2f71696974612d696d6167652d73746f72652e73332e616d617a6f6e6177732e636f6d2f302f35323439332f34393831363638612d383163612d316636642d623962362d3830363862366232643737382e706e67)
