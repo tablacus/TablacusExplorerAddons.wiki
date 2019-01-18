@@ -4,3 +4,9 @@
 
 ## Function
 Display grid lines in the details view
+
+## Similar Add-ons
+
+* [Gridlines](https://github.com/tablacus/TablacusExplorerAddons/wiki/gridlines)
+* [Stripes](https://github.com/tablacus/TablacusExplorerAddons/wiki/stripes)
+* [Stripes lite](https://github.com/tablacus/TablacusExplorerAddons/wiki/stripeslite)
