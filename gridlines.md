@@ -7,6 +7,6 @@ Display grid lines in the details view
 
 ## Similar Add-ons
 
-* [Gridlines](https://github.com/tablacus/TablacusExplorerAddons/wiki/gridlines)
+* [Underline](https://github.com/tablacus/TablacusExplorerAddons/wiki/underline)
 * [Stripes](https://github.com/tablacus/TablacusExplorerAddons/wiki/stripes)
 * [Stripes lite](https://github.com/tablacus/TablacusExplorerAddons/wiki/stripeslite)
