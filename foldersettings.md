@@ -17,7 +17,7 @@ Memorize listview settings and automatically restores them. A very powerfull hel
 2. By default, TE adheres to the current view when you navigate. This add-on lets TE adhere to the rules you specified, regardless of the current view.
 
 ## Config file
-foldersettings.xml
+`foldersettings.xml`
 
 ## Simular Add-ons
 * [Remember folder view settings](https://github.com/tablacus/TablacusExplorerAddons/wiki/remember)
