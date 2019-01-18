@@ -189,6 +189,7 @@ Tablacus Explorer Add-ons by Category
 * [Stripes lite](https://github.com/tablacus/TablacusExplorerAddons/wiki/stripeslite)
 * [No emphasis](https://github.com/tablacus/TablacusExplorerAddons/wiki/noemphasis)
 * [User style sheet](https://github.com/tablacus/TablacusExplorerAddons/wiki/usercss)
+* [Underline](https://github.com/tablacus/TablacusExplorerAddons/wiki/underline)
 
 ## Window
 * [Hide Title bar](https://github.com/tablacus/TablacusExplorerAddons/wiki/hidetitlebar)
