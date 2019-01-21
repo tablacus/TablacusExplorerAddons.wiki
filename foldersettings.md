@@ -2,23 +2,38 @@
 
 ## Function
 Apply a specific view to a specific folder based on folder name pattern
+Memorize listview settings and automatically restores them. A very powerful help for daily work.
 
-Memorize listview settings and automatically restores them. A very powerfull help for daily work.
-- Design things like column selection, width of columns, view mode, column order, sort order ...
-- At 'Options' of add-on Folder Settings select 'Use current folder view'
-- Accept with Ok button
-- You get the full path as filter in list (left and top right) and all saved settings in listbox (middle right)
-- Windows Explorer can save this settings, too. But ...
-- Feel free to fine tune [filter with wildcards](https://github.com/tablacus/TablacusExplorer/wiki/Filters-and-Queries) (e.g. C:\Windows*) and add many more presets (e.g. Tiles view with picture dimensions for your picture folders, audio details for your music folders ...)
-- Don't forget to accept with Ok button on bottom.
+By default, TE adheres to the current tab view when you navigate. This add-on lets TE adhere to the rules you specified, regardless of the currently used view.
 
-## Note
-1. First set up a view for general file folders (use `*` as [filter](https://github.com/tablacus/TablacusExplorer/wiki/Filters-and-Queries)). Then set up the views for exceptions.
-2. By default, TE adheres to the current view when you navigate. This add-on lets TE adhere to the rules you specified, regardless of the current view.
+Windows Explorer can save this settings too, but with this addon feel free to manually fine tune, [filter with wildcards](https://github.com/tablacus/TablacusExplorer/wiki/Filters-and-Queries) (e.g. C:\Windows*) and add many more presets (e.g. Tiles view with picture dimensions for your picture folders, audio details for your music folders ...)
+
+## Usage
+
+1. Design things like column selection, width of columns, view mode, column order, sort order, zoom level (Ctrl+MouseWheel)etc. ...
+2. Open the _Options_ dialog and navigate to of add-on _Folder Settings_ select _Use current folder view_
+3. Accept with _Ok_ button
+4. You get the current full path as filter in list (left and top right) and all saved settings in listbox (middle right)
+5. You can optionally change the full path in the _Filter_ field into a generic filter with wildcards to make it match several folders of the same type, rather that just the current one.
+5. Don't forget to accept with _Ok_ button on bottom.
+
+### Recommended procedures
+
+1. First set up a view for general file folders (use `*` as [filter](https://github.com/tablacus/TablacusExplorer/wiki/Filters-and-Queries)).
+2. Then set up the views for common exceptions.
+3. Lastly setup specific views for particular cases
+
+### Notes
+
+* Separate multiple filter rules per entry with a semicolon `;` like `*Photos*;Images\*;D:\Pictures;Graphics\Media**
+* To include only subfolders use `E:\Folder\*`
+* To exclude subfolders use `E:\Folder`
+* To include folder and subfolders use `E:\Folder;E:\Folder\*`
+* In case of multiple conflicting entries, if a folder matches multiple filters the last matching one in list order takes precedence. Filters are analyzed from top, last matching entry overrides all previous ones.
 
 ## Config file
 `foldersettings.xml`
 
-## Simular Add-ons
+## Similar Add-ons
 * [Remember folder view settings](https://github.com/tablacus/TablacusExplorerAddons/wiki/remember)
 * [Take over folder view settings](https://github.com/tablacus/TablacusExplorerAddons/wiki/takeoverfoldersettings)
