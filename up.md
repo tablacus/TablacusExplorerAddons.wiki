@@ -1,5 +1,5 @@
 # Up
-![image](https://user-images.githubusercontent.com/5156977/31580838-1a3870c0-b196-11e7-9d09-40818a72efca.png)
+![image](https://github.com/tablacus/TablacusExplorerAddons/wiki/images/up/1.png)
 
 ## Function
 Command button to go upwards

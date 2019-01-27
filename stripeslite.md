@@ -1,6 +1,6 @@
 # Stripes lite
 
-![Stripes lite](https://user-images.githubusercontent.com/5156977/33268647-59d3415e-d3c1-11e7-9044-91074e2e01ec.png)
+![Stripes lite](https://github.com/tablacus/TablacusExplorerAddons/wiki/images/stripeslite/1.png)
 
 ## Function
 Display alternating stripes in the background in details view
@@ -10,7 +10,7 @@ Stripes may be missing from a sort column. Use “[Color](https://github.com/tab
 
 Please install an add-on [No emphasis](https://github.com/tablacus/TablacusExplorerAddons/wiki/noemphasis) if the sort column is inappropriate like this.
 
-![image](https://user-images.githubusercontent.com/5156977/33268703-88f35cb2-d3c1-11e7-93ef-0b5504235292.png)
+![image](https://github.com/tablacus/TablacusExplorerAddons/wiki/images/noemphasis/1.png)
 
 If you check Explorer browser, this add-on will not work.
 

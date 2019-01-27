@@ -17,6 +17,6 @@ mouse.xml
 
 ## Option
 
-![image](https://user-images.githubusercontent.com/5156977/31580745-22bcb2da-b194-11e7-8c42-b283d2171ca5.png)
+![image](https://github.com/tablacus/TablacusExplorerAddons/wiki/images/mouse/1.png)
 
 [Customize mouse (buttons and gestures)](https://www.penflip.com/LightTempler/tablacus-explorer/blob/master/configuration/customize-mouse-buttons-and-gestures.txt)

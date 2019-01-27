@@ -1,7 +1,7 @@
 # Tab plus
 Advanced tab.
 
-![Tab plus](https://user-images.githubusercontent.com/5156977/31663095-dd0f8e08-b37b-11e7-8700-affe931c1bce.png)
+![Tab plus](https://github.com/tablacus/TablacusExplorerAddons/wiki/images/tabplus/1.png)
 
 ## Function
 Functions of "Tabs" add-on, plus:
