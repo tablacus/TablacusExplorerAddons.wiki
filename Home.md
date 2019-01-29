@@ -242,4 +242,5 @@ Tablacus Explorer Add-ons by Category
 * [Open Control Panel in Explorer](https://github.com/tablacus/TablacusExplorerAddons/wiki/opencpinexp)
 * [Fix selection on sort](https://github.com/tablacus/TablacusExplorerAddons/wiki/fixselection)
 * [Extract](https://github.com/tablacus/TablacusExplorerAddons/wiki/extract)
+* [Download](https://github.com/tablacus/TablacusExplorerAddons/wiki/download)
 * [Dll directory](https://github.com/tablacus/TablacusExplorerAddons/wiki/dlldirectory)
