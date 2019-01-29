@@ -213,6 +213,7 @@ Tablacus Explorer Add-ons by Category
 * [Auto save](https://github.com/tablacus/TablacusExplorerAddons/wiki/autosave)
 * [Save custom colors](https://github.com/tablacus/TablacusExplorerAddons/wiki/savecustcolors)
 * [Add-on switcher](https://github.com/tablacus/TablacusExplorerAddons/wiki/addonswitcher)
+* [Auto backup](https://github.com/tablacus/TablacusExplorerAddons/wiki/autobackup)
 
 ## Ease of Access
 * [Systray](https://github.com/tablacus/TablacusExplorerAddons/wiki/tasktray)
