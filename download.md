@@ -1,5 +1,6 @@
 # Download
 
+## Function
 Download files with external apps.
 (When XMLHttpRequest does not work etc.)
 
