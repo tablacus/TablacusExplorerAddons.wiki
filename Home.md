@@ -85,6 +85,7 @@ Tablacus Explorer Add-ons by Category
 * [Delete](https://github.com/tablacus/TablacusExplorerAddons/wiki/delete)
 * [Empty Recycle Bin](https://github.com/tablacus/TablacusExplorerAddons/wiki/emptyrecyclebin)
 * [Move content up](https://github.com/tablacus/TablacusExplorerAddons/wiki/movecontentup)
+* [Duplicate copy](https://github.com/tablacus/TablacusExplorerAddons/wiki/duplicatecopy)
 
 ## File Information
 * [Properties](https://github.com/tablacus/TablacusExplorerAddons/wiki/properties)
