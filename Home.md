@@ -90,6 +90,7 @@ Tablacus Explorer Add-ons by Category
 * [Empty Recycle Bin](https://github.com/tablacus/TablacusExplorerAddons/wiki/emptyrecyclebin)
 * [Move content up](https://github.com/tablacus/TablacusExplorerAddons/wiki/movecontentup)
 * [Duplicate copy](https://github.com/tablacus/TablacusExplorerAddons/wiki/duplicatecopy)
+* [Escape Unicode](https://github.com/tablacus/TablacusExplorerAddons/wiki/escape)
 
 ## File Information
 * [Properties](https://github.com/tablacus/TablacusExplorerAddons/wiki/properties)
