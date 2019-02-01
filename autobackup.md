@@ -6,4 +6,4 @@
 
 ## Note
 * You can customize the location of backup folder. The default is the parent folder of TE config folder.
-* You can customize
+* You can customize he number of backups to keep. The default is limitless.
