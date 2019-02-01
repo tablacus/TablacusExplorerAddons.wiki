@@ -1,4 +1,4 @@
-# Rename Dialog Box
+# Rename dialog box
 
 ## Function
 Show a dialog box to rename a file
