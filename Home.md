@@ -37,11 +37,14 @@ Tablacus Explorer Add-ons by Category
 
 ## Working with Folders
 * [Refresh](https://github.com/tablacus/TablacusExplorerAddons/wiki/refresh)
-* [Mixed sort](https://github.com/tablacus/TablacusExplorerAddons/wiki/mixedsort)
-* [Total file size sort](https://github.com/tablacus/TablacusExplorerAddons/wiki/totalfilesizesort)
 * [Flat](https://github.com/tablacus/TablacusExplorerAddons/wiki/flat)
 * [Single click activate fix](https://github.com/tablacus/TablacusExplorerAddons/wiki/singleclickactivate)
 * [Right key next](https://github.com/tablacus/TablacusExplorerAddons/wiki/rightkeynext)
+
+## Sort
+* [Mixed sort](https://github.com/tablacus/TablacusExplorerAddons/wiki/mixedsort)
+* [Total file size sort](https://github.com/tablacus/TablacusExplorerAddons/wiki/totalfilesizesort)
+* [Reset sort column](https://github.com/tablacus/TablacusExplorerAddons/wiki/resetsortcolumn)
 
 ## Filter
 * [Filter bar](https://github.com/tablacus/TablacusExplorerAddons/wiki/filterbar)
