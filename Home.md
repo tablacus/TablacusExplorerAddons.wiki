@@ -152,6 +152,7 @@ Tablacus Explorer Add-ons by Category
 
 ## Image
 * [Preview](https://github.com/tablacus/TablacusExplorerAddons/wiki/preview)
+* [Preview window](https://github.com/tablacus/TablacusExplorerAddons/wiki/previewwindow)
 * [Archive image](https://github.com/tablacus/TablacusExplorerAddons/wiki/archiveimage)
 * [Menu Image](https://github.com/tablacus/TablacusExplorerAddons/wiki/menuimage)
 * [Tooltip preview](https://github.com/tablacus/TablacusExplorerAddons/wiki/tooltippreview)
