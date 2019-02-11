@@ -161,6 +161,7 @@ Tablacus Explorer Add-ons by Category
 * [Susie Plug-in](https://github.com/tablacus/TablacusExplorerAddons/wiki/spi)
 * [Thumbnail engine](https://github.com/tablacus/TablacusExplorerAddons/wiki/thumbnailengine)
 * [GFL SDK](https://github.com/tablacus/TablacusExplorerAddons/wiki/gflsdk)
+* [Total Commander Lister Plug-in](https://github.com/tablacus/TablacusExplorerAddons/wiki/wlx)
 
 ## Ranking and Labels
 * [Badge](https://github.com/tablacus/TablacusExplorerAddons/wiki/badge)
