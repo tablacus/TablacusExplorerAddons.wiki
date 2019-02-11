@@ -27,6 +27,7 @@ Tablacus Explorer Add-ons by Category
 * [Recently closed tabs](https://github.com/tablacus/TablacusExplorerAddons/wiki/recentlyclosedtabs)
 * [History](https://github.com/tablacus/TablacusExplorerAddons/wiki/history)
 * [Speed Dial](https://github.com/tablacus/TablacusExplorerAddons/wiki/speeddial)
+* [Navigation sound](https://github.com/tablacus/TablacusExplorerAddons/wiki/navigationsound)
 
 ## Folder View
 * [Remember folder view settings](https://github.com/tablacus/TablacusExplorerAddons/wiki/remember)
