@@ -209,6 +209,7 @@ Tablacus Explorer Add-ons by Category
 * [To the top in the drag](https://github.com/tablacus/TablacusExplorerAddons/wiki/dragtop)
 * [No infotip](https://github.com/tablacus/TablacusExplorerAddons/wiki/noinfotip)
 * [Quickly open menus](https://github.com/tablacus/TablacusExplorerAddons/wiki/quickmenu)
+* [Drag and Drop](https://github.com/tablacus/TablacusExplorerAddons/wiki/dragdrop)
 * [Notepad alternative](https://github.com/tablacus/TablacusExplorerAddons/wiki/notepadalternative)
 * [Replace Command](https://github.com/tablacus/TablacusExplorerAddons/wiki/replacecommand)
 
