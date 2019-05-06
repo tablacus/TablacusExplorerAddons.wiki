@@ -12,7 +12,7 @@ You can connect to or disconnect from a network drive using the menu.
 * [Drive bar](https://github.com/tablacus/TablacusExplorerAddons/wiki/drivebar)
 
 ***
-# Japanses
+# Japanese
 ## ドライブ ボタン
 - PCに接続されているドライブを、既存のタブで開くためのボタンを表示する。
  (ボタンを押すとドライブをメニュー形式で表示)
