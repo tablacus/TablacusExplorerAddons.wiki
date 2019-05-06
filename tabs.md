@@ -14,3 +14,9 @@ Tabs".
 
 ## Similar Add-ons
 * [Tab plus](https://github.com/tablacus/TablacusExplorerAddons/wiki/tabplus)
+
+# Japanese
+
+## タブ
+- 旧タブ関連の設定
+- [タブプラス](https://github.com/tablacus/TablacusExplorerAddons/wiki/tabplus)アドオンを使用する場合はこのアドオンは不要。
