@@ -12,6 +12,8 @@ tabcolor.xml
 ## Simular Add-ons
 * [Tab color plus](https://github.com/tablacus/TablacusExplorerAddons/wiki/tabcolorplus)
 
+----
+
 # Japanese
 
 ## タブに色を付ける
