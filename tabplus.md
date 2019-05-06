@@ -28,4 +28,4 @@ Functions of "Tabs" add-on, plus:
 ## タブプラス
 
 - タブ関連の設定
-- スタイルシート([タブのデザイン]アドオン)でデザインを変更できる。
+- [スタイルシート](https://github.com/tablacus/TablacusExplorerAddons/wiki/usercss)([タブのデザイン](https://github.com/tablacus/TablacusExplorerAddons/wiki/tabdesign))でデザインを変更できる。
