@@ -16,3 +16,8 @@ Grab and move the window.
 * [Maximize button](https://github.com/tablacus/TablacusExplorerAddons/wiki/maximizebutton)
 * [Minimize button](https://github.com/tablacus/TablacusExplorerAddons/wiki/minimizebutton)
 
+***
+
+# Japanese
+## グラブ バー
+ グラブバーをドラッグすることでウィンドウを移動させることができる。
