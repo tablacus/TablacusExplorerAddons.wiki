@@ -10,7 +10,14 @@ Shared folder tree for all tabs and panes
 ## Simular Add-ons
 * [Tree view](https://github.com/tablacus/TablacusExplorerAddons/wiki/treeview)
 
+---
+# Japanese
+
+## サイド ツリー
+ サイドバーにツリーを表示する。
 ____
+# Chinese
+
 ## 功能
 所有标签和窗口使用同一个树状结构
 
