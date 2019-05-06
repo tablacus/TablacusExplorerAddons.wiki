@@ -3,7 +3,7 @@
 ## Function
 Maximize the window.
 
-![Maximize button](https://github.com/tablacus/TablacusExplorerAddons/wiki/images/closebutton/1.png)
+![Maximize button](https://github.com/tablacus/TablacusExplorerAddons/wiki/images/maximizebutton/1.png)
 
 ## Related Add-ons
 
@@ -11,3 +11,9 @@ Maximize the window.
 * [Grab bar](https://github.com/tablacus/TablacusExplorerAddons/wiki/grabbar)
 * [Grab button](https://github.com/tablacus/TablacusExplorerAddons/wiki/grabbutton)
 * [Minimize button](https://github.com/tablacus/TablacusExplorerAddons/wiki/minimizebutton)
+* [Close button](https://github.com/tablacus/TablacusExplorerAddons/wiki/closebutton)
+
+***
+# Japanese
+## 最大化 ボタン
+タイトルバーに付いている最大化ボタンと同機能のボタンを表示する。
