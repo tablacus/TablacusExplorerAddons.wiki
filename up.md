@@ -5,3 +5,10 @@
 Command button to go upwards
 - Click: Go to parent folder
 - Right click: Show a menu of ascendant folders
+
+***
+
+# Japanese
+## 上へ
+- 一階層上にカレントフォルダを移動するためのボタンを表示する。
+- ボタンを右クリックで上位階層フォルダのリストを表示する。
