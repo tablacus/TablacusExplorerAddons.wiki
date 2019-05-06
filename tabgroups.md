@@ -12,3 +12,8 @@ A workspace (tab group) is a collection of of tabs and panes you work with. This
 - You can save a workspace as a file and load it later.
 - You can drag-and-drop objects among the workspaces.
 - TE saves all opened workspaces when it exits, and restores them when it starts.
+
+# Japanese
+
+## タブ グループ
+- タブを階層化してグループ分けできるようにする。(通常のタブの上に親タブが付く)
