@@ -10,3 +10,9 @@ Text-only address bar
 * [Address bar](https://github.com/tablacus/TablacusExplorerAddons/wiki/addressbar)
 * [Inner Address Bar](https://github.com/tablacus/TablacusExplorerAddons/wiki/inneraddressbar)
 * [Inner Breadcrumbs Address Bar](https://github.com/tablacus/TablacusExplorerAddons/wiki/innerbreadcrumbsaddressbar)
+
+
+***
+# Japanese
+## シンプル アドレス バー
+シンプルなアドレスバーを表示する。
