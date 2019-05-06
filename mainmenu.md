@@ -11,3 +11,10 @@ To customize the menu, use "Tools > Options > Menus".
 ## Similar Add-ons
 
 * [Main Menu Button](https://github.com/tablacus/TablacusExplorerAddons/wiki/mainmenubutton)
+
+---
+
+# Japanese
+
+## メイン メニュー
+ メインメニューを表示する。
