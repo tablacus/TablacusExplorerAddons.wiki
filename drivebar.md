@@ -8,6 +8,9 @@ Tool bar of drive buttons
 ## Note
 TE can refresh the drive bar automatically when any drive is added or removed.
 
+## Similar Add-ons
+* [Drive button](https://github.com/tablacus/TablacusExplorerAddons/wiki/drivebutton)
+
 ***
 # Japanese
 ## ドライブ バー
