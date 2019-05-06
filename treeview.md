@@ -9,3 +9,11 @@ To customize the folder tree, choose "Tools > Options > Tree" and "Tools > Optio
 
 ## Simular Add-ons
 * [Side tree view](https://github.com/tablacus/TablacusExplorerAddons/wiki/sidetreeview)
+
+---
+
+# Japanese
+
+## ツリー
+ 一覧画面の横にツリーを表示するためのボタンなど。  
+- ツリーと一覧画面の連動には、このアドオンが必要
