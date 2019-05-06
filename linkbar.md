@@ -11,4 +11,8 @@ linkbar.xml
 ## Similar Add-ons
 * [Tool bar](https://github.com/tablacus/TablacusExplorerAddons/wiki/toolbar/)
 
+***
 
+# Japanese
+## リンク バー
+ ドラッグアンドドロップでファイルやフォルダのリンクを作成できる。
