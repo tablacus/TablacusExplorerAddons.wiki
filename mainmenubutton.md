@@ -11,4 +11,11 @@ To change the menu bar to a button:
 ## Similar Add-ons
 * [Main Menu](https://github.com/tablacus/TablacusExplorerAddons/wiki/mainmenu)
 
+---
+
+# Japanese
+
+## メイン メニュー ボタン
+ メインメニューをまとめたボタンを表示する。(メニュー項目は[メインメニュー](https://github.com/tablacus/TablacusExplorerAddons/wiki/mainmenu)と同じ)
+
 
