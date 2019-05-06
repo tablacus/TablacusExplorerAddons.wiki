@@ -10,3 +10,9 @@ Do not display TE’s title bar
 * [Close button](https://github.com/tablacus/TablacusExplorerAddons/wiki/closebutton)
 * [Maximize button](https://github.com/tablacus/TablacusExplorerAddons/wiki/maximizebutton)
 * [Minimize button](https://github.com/tablacus/TablacusExplorerAddons/wiki/minimizebutton)
+
+***
+
+# Japanese
+## タイトル バーを消す
+タイトルバーを非表示にする。
