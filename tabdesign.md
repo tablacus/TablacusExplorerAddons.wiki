@@ -23,3 +23,11 @@ Customize the appearance of tabs
 
 ## Another add-on or [application] required
 * [Tab plus](https://github.com/tablacus/TablacusExplorerAddons/wiki/tabplus)
+
+---
+
+# Japanese
+
+## タブのデザイン
+- タブやタブグループのデザインを、スタイルシートを使って設定する。
+- [タブファイラー開発ブログ > タブのデザイン](http://tablacus.hatenablog.com/entry/2015/03/13/000418)
