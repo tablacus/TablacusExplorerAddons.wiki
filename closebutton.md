@@ -12,3 +12,8 @@ Close the window.
 * [Grab button](https://github.com/tablacus/TablacusExplorerAddons/wiki/grabbutton)
 * [Maximize button](https://github.com/tablacus/TablacusExplorerAddons/wiki/maximizebutton)
 * [Minimize button](https://github.com/tablacus/TablacusExplorerAddons/wiki/minimizebutton)
+
+***
+# Japanese
+## 閉じる ボタン
+タイトルバーに付いている閉じるボタンと同機能のボタンを表示する。
