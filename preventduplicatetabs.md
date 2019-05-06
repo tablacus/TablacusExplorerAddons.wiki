@@ -8,3 +8,10 @@ Automatically prevent from any duplicated tab in the same pane
 - When a folder is chosen to open (by choosing it from the Favorites menu, for example) and is found duplicated, it will not be opened.
 - When you navigate to a folder which is already opened in another tab, the tab will be closed.
 - Prevention works on pane basis. The same folder can still be opened or be navigated to on another pane.
+
+---
+
+# Japanese
+
+## 重複タブ禁止
+- 既に開いているタブ(フォルダ)を開こうとすると、そのタブに移動してタブの重複をふせぐ。
