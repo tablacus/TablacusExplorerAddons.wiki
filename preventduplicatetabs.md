@@ -9,6 +9,9 @@ Automatically prevent from any duplicated tab in the same pane
 - When you navigate to a folder which is already opened in another tab, the tab will be closed.
 - Prevention works on pane basis. The same folder can still be opened or be navigated to on another pane.
 
+## Similar Add-ons
+* [Close duplicate tabs](https://github.com/tablacus/TablacusExplorerAddons/wiki/closeduplicatetabs)
+
 ---
 
 # Japanese
