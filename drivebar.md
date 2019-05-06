@@ -7,3 +7,9 @@ Tool bar of drive buttons
 
 ## Note
 TE can refresh the drive bar automatically when any drive is added or removed.
+
+***
+# Japanese
+## ドライブ バー
+- PCに接続されているドライブを、新しいタブで開くためのボタンを並べたバーを表示する。
+- ボタンを右クリックでドライブに対応するコンテキストメニューを表示する。
