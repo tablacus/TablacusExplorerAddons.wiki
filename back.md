@@ -8,4 +8,9 @@ Command button to go backwards
 
 ## Simular Add-ons
 
-* Inner Back
+* [Inner Back](https://github.com/tablacus/TablacusExplorerAddons/wiki/innerback)
+
+***
+# Japanese
+## 戻る
+履歴を戻るためのボタンを表示する。
