@@ -17,8 +17,15 @@ Functions of "Tabs" add-on, plus:
 
 ## Options
 
-![Options](https://user-images.githubusercontent.com/5156977/31663185-1ef64c6c-b37c-11e7-98ac-916a010d83b9.png)
+![Options](https://github.com/tablacus/TablacusExplorerAddons/wiki/images/tabplus/1.png)
 
 ## Similar Add-ons
 
 * [Tabs](https://github.com/tablacus/TablacusExplorerAddons/wiki/tabs)
+
+# Japanese
+
+## タブプラス
+
+- タブ関連の設定
+- スタイルシート([タブのデザイン]アドオン)でデザインを変更できる。
