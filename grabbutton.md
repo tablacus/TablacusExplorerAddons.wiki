@@ -15,3 +15,9 @@ Grab and move the window.
 * [Close button](https://github.com/tablacus/TablacusExplorerAddons/wiki/closebutton)
 * [Maximize button](https://github.com/tablacus/TablacusExplorerAddons/wiki/maximizebutton)
 * [Minimize button](https://github.com/tablacus/TablacusExplorerAddons/wiki/minimizebutton)
+
+***
+
+# Japanese
+## グラブ ボタン
+グラブボタンをドラッグすることでウィンドウを移動させることができる。
