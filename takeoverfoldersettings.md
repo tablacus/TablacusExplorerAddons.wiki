@@ -16,4 +16,8 @@ takeoverfoldersettings.txt
 * [Remember folder view settings](https://github.com/tablacus/TablacusExplorerAddons/wiki/remember)
 * [Folder settings](https://github.com/tablacus/TablacusExplorerAddons/wiki/foldersettings)
 
+***
 
+# Japanese
+## フォルダの表示設定を引き継ぐ
+カレントフォルダの表示設定を引き継いでフォルダ移動ができるようにする。
