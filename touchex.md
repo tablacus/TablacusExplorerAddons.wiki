@@ -8,3 +8,7 @@ Context command to change
 - last accessed date and time
 
 of selected items using a dialog box
+***
+# Japanese
+## タイムスタンプの変更
+ファイルやフォルダの更新日時、作成日時、アクセス日時を任意に変更する。
