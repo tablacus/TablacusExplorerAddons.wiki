@@ -37,3 +37,12 @@ Windows Explorer can save this settings too, but with this addon feel free to ma
 ## Similar Add-ons
 * [Remember folder view settings](https://github.com/tablacus/TablacusExplorerAddons/wiki/remember)
 * [Take over folder view settings](https://github.com/tablacus/TablacusExplorerAddons/wiki/takeoverfoldersettings)
+***
+
+# Japanese
+## フォルダ設定
+ 任意のフォルダを常に同じ表示になるように設定する。
+ (メニュー＞ツール＞このフォルダーのカスタマイズの使用には、このアドオンが必要)
+ 
+:link:[フォルダ設定の使い方](http://tablacus.hatenablog.com/entry/2015/01/29/210111)  
+:link:[カラムの保存方法の選択](http://tablacus.hatenablog.com/entry/2015/02/05/225055)
