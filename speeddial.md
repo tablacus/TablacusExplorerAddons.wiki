@@ -9,3 +9,9 @@ Show a list of most frequently opened folders when you add a tab
 
 ## Config file
 speeddial.tsv
+***
+# Japanese
+## スピードダイヤル
+新しいタブに、頻繁にアクセスしたタブのリストを表示して素早く開けるようにする。
+
+(オプション＞タブ＞新しいタブの設定よりも、このアドオンが優先される)
