@@ -70,3 +70,8 @@ It looks long and complicated.
 ## Similar Add-ons
 * [Take over folder view settings](https://github.com/tablacus/TablacusExplorerAddons/wiki/takeoverfoldersettings)
 * [Folder settings](https://github.com/tablacus/TablacusExplorerAddons/wiki/foldersettings)
+***
+
+# Japanese
+## フォルダの表示設定を覚える
+フォルダの表示設定を変更した際に、その変更内容を自動で覚えていく。
