@@ -7,3 +7,7 @@ Command button of clipboard operations
 ## Note
 “Paste source” includes:
 - whether the source items are cut or copied, and the item names
+***
+# Japanese
+## クリップボード
+ファイルやフォルダの切り取り／コピー／貼り付けコマンドを、まとめたボタンを表示する。
