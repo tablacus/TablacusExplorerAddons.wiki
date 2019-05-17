@@ -11,3 +11,7 @@ Tool bar of the favorites items
 - At menu 'Favorites' you can add any directory location to your favorites list.
 - To quickly jump to this locations the Horizontal Favorites Bar presents them as buttons .
 - A right click onto a favorite gives the original context menu
+***
+# Japanese
+## お気に入り バー(水平) 
+お気に入りバーを表示する。(水平に表示)
