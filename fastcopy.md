@@ -11,3 +11,7 @@ Use FastCopy for any file/folder copy/move/delete operation so that TE does not 
 * [Multi Thread](https://github.com/tablacus/TablacusExplorerAddons/wiki/multithread)
 * [Fire File Copy](https://github.com/tablacus/TablacusExplorerAddons/wiki/ffc)
 * [TeraCopy](https://github.com/tablacus/TablacusExplorerAddons/wiki/teracopy)
+***
+# Japanese
+## FastCopy
+FastCopy(高速ファイルコピーツール)でファイル操作をする。
