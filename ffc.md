@@ -11,4 +11,9 @@ Use Fire File Copy for any file/folder copy/move operation so that TE does not f
 * [Multi Thread](https://github.com/tablacus/TablacusExplorerAddons/wiki/multithread)
 * [FastCopy](https://github.com/tablacus/TablacusExplorerAddons/wiki/fastcopy)
 * [TeraCopy](https://github.com/tablacus/TablacusExplorerAddons/wiki/teracopy)
+***
+# Japanese
+## Fire File Copy
+Fire File Copy(高速ファイルコピーツール)でファイル操作をする。
 
+:link:[Fire File Copyとの連携](http://tablacus.hatenablog.com/entry/2013/12/29/230540)
