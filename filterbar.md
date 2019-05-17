@@ -18,3 +18,7 @@ Show items with names matching an input filter and hide those do not
 
 2. Can opt to support regular expression and Migemo
     - /regular expression/
+***
+# Japanese
+## フィルター バー
+一覧画面にフィルターをかけてファイルやフォルダの表示を制限する。
