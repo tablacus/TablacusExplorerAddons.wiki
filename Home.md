@@ -1,4 +1,4 @@
-Tablacus Explorer Add-ons by Category
+# Tablacus Explorer Add-ons by Category
 
 ## Input Devices
 * [Key](https://github.com/tablacus/TablacusExplorerAddons/wiki/key)
