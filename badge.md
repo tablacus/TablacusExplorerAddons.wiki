@@ -1,5 +1,7 @@
 # Badge
 
+Assign and sort items with a 1 to 5 rating system displayed as an icon badge
+
 Evaluation displayed on the upper right of the icon.
 
 ![image](https://github.com/tablacus/TablacusExplorerAddons/wiki/images/badge/1.png)
