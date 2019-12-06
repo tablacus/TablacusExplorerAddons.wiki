@@ -1,7 +1,8 @@
 # Inner Breadcrumbs Address Bar
 
 ## Function
-Individual breadcrumbs address bar for each pane
+Individual breadcrumbs address bar for each pane.
+You can drag and drop items into parent folders in the breadcrumb to move or copy.
 
 ## Similar Add-ons
 * [Address bar](https://github.com/tablacus/TablacusExplorerAddons/wiki/addressbar)
