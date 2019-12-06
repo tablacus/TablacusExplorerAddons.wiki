@@ -3,7 +3,7 @@
 ![Address bar](https://github.com/tablacus/TablacusExplorerAddons/wiki/images/addressbar/1.png)
 
 ## Function
-Breadcrumbs address bar
+Breadcrumbs address bar.
 
 Shows fullpath of currently selected tab.
 
@@ -12,6 +12,10 @@ Shows fullpath of currently selected tab.
 Breadcrumbs style
 
 ![Address bar (Breadcrumbs style)](https://github.com/tablacus/TablacusExplorerAddons/wiki/images/addressbar/2.png)
+
+While displaying breadcrumbs you can drag and drop items into parent folders to move or copy.
+
+![Tablacus_MoveCopy](https://user-images.githubusercontent.com/8735426/70340366-984b3900-1848-11ea-86d0-36c8ec1873e0.gif)
 
 XP style
 
