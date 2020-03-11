@@ -13,7 +13,7 @@ If you check Explorer browser, this add-on will not work.
 ## Another add-on or [application] required
 [Internet Explorer 8 or higher] on Windows XP
 
-## Simular Add-ons
+## Similar Add-ons
 * [Stripes lite](https://github.com/tablacus/TablacusExplorerAddons/wiki/stripeslite)
 * [Gridlines](https://github.com/tablacus/TablacusExplorerAddons/wiki/gridlines)
 * [Underline](https://github.com/tablacus/TablacusExplorerAddons/wiki/underline)
