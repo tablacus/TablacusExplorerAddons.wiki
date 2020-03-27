@@ -51,6 +51,7 @@
 * [Filter bar](https://github.com/tablacus/TablacusExplorerAddons/wiki/filterbar)
 * [Filter list](https://github.com/tablacus/TablacusExplorerAddons/wiki/filterlist)
 * [Filter button](https://github.com/tablacus/TablacusExplorerAddons/wiki/filterbutton)
+* [Switch hidden filter](https://github.com/tablacus/TablacusExplorerAddons/wiki/switchhiddenfilter)
 
 ## Search
 * [Search bar](https://github.com/tablacus/TablacusExplorerAddons/wiki/searchbar)
