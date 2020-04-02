@@ -28,6 +28,8 @@
 * [History](https://github.com/tablacus/TablacusExplorerAddons/wiki/history)
 * [Speed Dial](https://github.com/tablacus/TablacusExplorerAddons/wiki/speeddial)
 * [Navigation sound](https://github.com/tablacus/TablacusExplorerAddons/wiki/navigationsound)
+* [Set Home](https://github.com/tablacus/TablacusExplorerAddons/wiki/sethome)
+* [Go Home](https://github.com/tablacus/TablacusExplorerAddons/wiki/gohome)
 
 ## Folder View
 * [Remember folder view settings](https://github.com/tablacus/TablacusExplorerAddons/wiki/remember)
