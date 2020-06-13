@@ -17,7 +17,7 @@ Functions of "Tabs" add-on, plus:
 
 ## Options
 
-![Options](https://github.com/tablacus/TablacusExplorerAddons/wiki/images/tabplus/1.png)
+![Options](https://github.com/tablacus/TablacusExplorerAddons/wiki/images/tabplus/2.png)
 
 ## Similar Add-ons
 
