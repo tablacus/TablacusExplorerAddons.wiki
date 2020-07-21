@@ -3,6 +3,8 @@
 ## Function
 Grab and move the window.
 
+Double click the grab button to maximize/restore the window
+
 ![Grab button](https://github.com/tablacus/TablacusExplorerAddons/wiki/images/grabbutton/1.png)
 
 ## Simular Add-ons
