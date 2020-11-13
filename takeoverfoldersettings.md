@@ -1,7 +1,6 @@
 # Take over folder view settings
 
-## Function
-Apply the same view to all file folders
+Same view to all file folders
 - when you navigate, and
 - across TE sessions
 
