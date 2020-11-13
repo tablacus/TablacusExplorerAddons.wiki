@@ -1,6 +1,4 @@
-# Find files
 
-## Function
 Search by file name (accept wildcards) and/or by text contents (case insensitive)
 
 ## Note
