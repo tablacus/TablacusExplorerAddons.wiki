@@ -1,7 +1,5 @@
-# Filter button
+Input a filter
 
-## Function
-Command button to input a filter
 ***
 # Japanese
 ## フィルター ボタン
