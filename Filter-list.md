@@ -1,7 +1,4 @@
-# Filter list
-
-## Function
-Click the filter icon to show a menu of user-defined filters
+Shows a menu of user-defined filters
 
 ## Config file
 filterlist.tsv
