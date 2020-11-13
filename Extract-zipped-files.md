@@ -1,5 +1,3 @@
-# Extract
-
 Extract zipped files with external apps.
 (When Windows zip extractor does not work etc.)
 
