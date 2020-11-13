@@ -1,5 +1,3 @@
-# Take over folder view settings
-
 Same view to all file folders
 - when you navigate, and
 - across TE sessions
