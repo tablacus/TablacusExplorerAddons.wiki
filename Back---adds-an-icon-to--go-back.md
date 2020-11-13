@@ -1,7 +1,6 @@
 - Click: Go to last visited folder
 - Right click: Show a menu of visited folders
 
-## Back
 ![Back](https://github.com/tablacus/TablacusExplorerAddons/wiki/images/back/1.png)
 
 
