@@ -1,6 +1,3 @@
-# Check box
-
-## Function
 Use a check box beside each item for selection
 
 ## Note
