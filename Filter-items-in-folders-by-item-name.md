@@ -1,11 +1,7 @@
-# Filter bar
-
-Filter items in folders by item name.
+Show items with names matching an input filter and hide those do not
 
 ![Filter bar](https://github.com/tablacus/TablacusExplorerAddons/wiki/images/filterbar/1.png)
 
-## Function
-Show items with names matching an input filter and hide those do not
 
 ## Note
 
