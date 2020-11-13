@@ -1,5 +1,3 @@
-# Status Bar
-## Function
 Display item count or selection count, like the default behavior of Windows
 
 ## Note
