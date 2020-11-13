@@ -1,7 +1,6 @@
 # Reset Columns
 
-## Function
-Apply the column settings in Windows Explorer details view to the current folder
+Apply the column settings that is default in Windows Explorer details view  to the current folder
 
 ## Note
 1. Menu option: “File > Reset Columns”
