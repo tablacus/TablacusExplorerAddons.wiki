@@ -1,5 +1,3 @@
-# Reset Columns
-
 Apply the column settings that is default in Windows Explorer details view  to the current folder
 
 ## Note
