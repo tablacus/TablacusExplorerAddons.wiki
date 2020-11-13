@@ -1,6 +1,5 @@
-# Paste
-## Function
-Command button to paste all items in Windows clipboard to the current folder
+Icon to paste all items in Windows clipboard to the current folder
+
 ***
 # Japanese
 ## 貼り付け
