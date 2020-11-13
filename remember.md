@@ -1,7 +1,6 @@
 # Remember folder view settings
 
-## Function
-Remember the view of each folder when you browse, like the default behavior of Windows.
+* Remember the view of each folder when you browse, like the default behavior of Windows.
 
 ## Options
 ![Remember folder view settings](https://github.com/tablacus/TablacusExplorerAddons/wiki/images/remember/1.png)
