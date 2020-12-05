@@ -1,7 +1,5 @@
 Adds filter icon
 
-Input a filter
-
 ***
 # Japanese
 ## フィルターボタン
