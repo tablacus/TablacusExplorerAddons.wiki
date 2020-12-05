@@ -1,3 +1,5 @@
+Adds Filter bar to filter items
+
 Show items with names matching an input filter and hide those do not
 
 ![Filter bar](https://github.com/tablacus/TablacusExplorerAddons/wiki/images/filterbar/1.png)
@@ -16,5 +18,5 @@ Show items with names matching an input filter and hide those do not
     - /regular expression/
 ***
 # Japanese
-## フィルター バー
+## フィルターバー
 一覧画面にフィルターをかけてファイルやフォルダの表示を制限する。
