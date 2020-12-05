@@ -1,3 +1,5 @@
+# Reset Columns to default
+
 Apply the column settings that is default in Windows Explorer details view  to the current folder
 
 Menu option: “File > Reset Columns”
