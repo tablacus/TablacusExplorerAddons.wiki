@@ -1,3 +1,5 @@
+Editing check box beside each item for selection
+
 Use a check box beside each item for selection
 
 ## Note
