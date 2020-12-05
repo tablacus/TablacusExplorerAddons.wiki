@@ -1,3 +1,5 @@
+**Adds icon to go Back**
+
 - Click: Go to last visited folder
 - Right click: Show a menu of visited folders
 
