@@ -1,3 +1,5 @@
+Adds icon to 'paste'
+
 Icon to paste all items in Windows clipboard to the current folder
 
 ***
