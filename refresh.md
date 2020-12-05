@@ -1,3 +1,5 @@
+Adds icon for 'refresh'
+
 Icon to refresh the contents of the current folder
 
 ***
