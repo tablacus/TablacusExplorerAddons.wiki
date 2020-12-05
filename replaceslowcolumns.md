@@ -1,3 +1,5 @@
+**Replace with fast "Modified Date" column**
+
 When you browse, app automatically replaces the slow "Date" column with the fast "Modified Date" column, if the latter is not currently in the view.
 
 ## Note
