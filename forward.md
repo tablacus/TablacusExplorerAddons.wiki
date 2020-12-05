@@ -1,3 +1,5 @@
+**Adds icon to go forward**
+
 - Click: Go to the folder just went back from
 - Right click: Show a menu of folders went back from
 
