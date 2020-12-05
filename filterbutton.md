@@ -1,6 +1,8 @@
+Adds filter icon
+
 Input a filter
 
 ***
 # Japanese
-## フィルター ボタン
+## フィルターボタン
 フィルター設定用のダイアログを表示して、一覧画面にフィルターをかける。
