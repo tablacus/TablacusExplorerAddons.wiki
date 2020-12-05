@@ -1,3 +1,4 @@
+# Search by file name
 
 Search by file name (accept wildcards) and/or by text contents (case insensitive)
 
