@@ -1,3 +1,5 @@
+**Adds status bar to Display item count or selection count**
+
 Display item count or selection count, like the default behavior of Windows
 
 ## Note
