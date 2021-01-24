@@ -25,7 +25,7 @@ Windows Explorer can save this settings too, but with this addon feel free to ma
 
 ### Notes
 
-* Separate multiple filter rules per entry with a semicolon `;` like `*Photos*;Images\*;D:\Pictures;Graphics\Media**
+* Separate multiple filter rules per entry with a semicolon `;` like `*Photos*;Images\*;D:\Pictures;Graphics\Media*`
 * To include only subfolders use `E:\Folder\*`
 * To exclude subfolders use `E:\Folder`
 * To include folder and subfolders use `E:\Folder;E:\Folder\*`
