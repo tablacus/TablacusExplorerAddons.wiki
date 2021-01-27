@@ -242,6 +242,7 @@
 * [Control Panel Button](https://github.com/tablacus/TablacusExplorerAddons/wiki/controlpanelbutton)
 * [Run](https://github.com/tablacus/TablacusExplorerAddons/wiki/run)
 * [Retouch](https://github.com/tablacus/TablacusExplorerAddons/wiki/retouch)
+* [X-Finder](https://github.com/tablacus/TablacusExplorerAddons/wiki/xfinder)
 
 ## File system
 * [Total Commander File System Plug-in](https://github.com/tablacus/TablacusExplorerAddons/wiki/wfx)
