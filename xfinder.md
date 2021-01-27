@@ -1,0 +1,34 @@
+# X-Finder
+
+_(This is a stub page, more info will be added)_
+
+X-Finder is an older file management software previously [created by Gaku](https://github.com/tablacus).
+
+X-Finder add-on allows you to use the built-in commands of X-Finder.
+
+[X-Finder's instructions](https://www.eonet.ne.jp/~gakana/xf.html) are in Japanese only.
+
+## Usage
+
+The X-Finder add-on exposes a lot of variables that can be used elsewhere throughout Tablacus in menus, paths and scripting
+
+
+
+## Variables
+
+| Variable | Description |
+| - | - |
+| `%X-Finder%` | Current folder where Tablacus Explorer is installed and running from (for portable use) |
+| `%Focused%` | Currently focused item path |
+| `%FocusedName%` | Currently focused item name (except extension) |
+| `%Other%` | Other folder (for split pane) |
+| `%SendTo%` | Send To menu items path |
+| `%FileContents%` | File contents of currently focused item |
+| `%Clipboard%` | Clipboard |
+| `%Clipboard1%` | Clipboard (Except line breaks) |
+| `%Attrib%` | Attributes of currently focused item |
+| `%TabName%` | Current tab name |
+| `%TabColor%` | Current tab color |
+| `%DateTime:date time format% (%DateTime:yyyyMMddHHmmss%)` | Date time string of now |
+| `%TimeStamp:date time format% (%TimeStamp:yyyyMMddHHmmss%)` | Date time currently focused item |
+| `%inputdata%` | For external command "Input:" and "ChooseFolder:" |
