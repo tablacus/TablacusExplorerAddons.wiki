@@ -70,3 +70,14 @@ Commands available for buttons, menu entries and keyboard shortcuts
 |`Thumbnail:`||
 |`Unlock:`||
 |`Viewstyle:`||
+
+## Tips
+
+### Copy name of all selected items to clipboard
+
+Source: https://github.com/tablacus/TablacusExplorer/issues/366#issuecomment-770373915
+
+To copy the name of all selected items to clipboard in a menu entry or button add a new entry.
+Set _Type _to `X-Finder` and _Options _to `ClipPath:12`
+
+![Copy selected names to clipboard](https://user-images.githubusercontent.com/5156977/106383607-5bf27900-640a-11eb-8e1d-c75fd6ffdd86.png)
