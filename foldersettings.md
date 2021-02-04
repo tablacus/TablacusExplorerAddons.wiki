@@ -34,6 +34,10 @@ Windows Explorer can save this settings too, but with this addon feel free to ma
 ## Config file
 `foldersettings.xml`
 
+## Quickly access settings.
+
+If you find yourself frequently setting up folder view settings, and need a convenient way to quickly access this addon settings you can set up a new menu entry or toolbar button to access them by adding a new entry to the desired menu or toolbar, setting it to _JScript_ and under options entering `AddonOptions("foldersettings")`
+
 ## Similar Add-ons
 * [Remember folder view settings](https://github.com/tablacus/TablacusExplorerAddons/wiki/remember)
 * [Take over folder view settings](https://github.com/tablacus/TablacusExplorerAddons/wiki/takeoverfoldersettings)
