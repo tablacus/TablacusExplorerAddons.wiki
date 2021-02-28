@@ -43,6 +43,7 @@
 * [Flat](https://github.com/tablacus/TablacusExplorerAddons/wiki/flat)
 * [Single click activate fix](https://github.com/tablacus/TablacusExplorerAddons/wiki/singleclickactivate)
 * [Right key next](https://github.com/tablacus/TablacusExplorerAddons/wiki/rightkeynext)
+* [Synchronize](https://github.com/tablacus/TablacusExplorerAddons/wiki/synchronize)
 
 ## Sort
 * [Mixed sort](https://github.com/tablacus/TablacusExplorerAddons/wiki/mixedsort)
