@@ -1,3 +1,5 @@
+# Full path bar
+
 Display the full path of:
 - the current folder (when no item is selected),
 - or the current selection
