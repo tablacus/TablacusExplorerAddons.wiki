@@ -1,3 +1,5 @@
+# Filter list
+
 Shows a menu of user-defined filters
 
 ## Config file
