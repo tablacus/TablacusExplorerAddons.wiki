@@ -12,7 +12,13 @@ X-Finder add-on allows you to use the built-in commands of X-Finder.
 
 The X-Finder add-on exposes a lot of variables that can be used elsewhere throughout Tablacus in menus, paths and scripting
 
+Install the addon
 
+![Install X-Finder Addon](https://user-images.githubusercontent.com/5156977/44345175-86b41580-a4cd-11e8-8102-06b326529d19.png)
+
+You can then use the provided variables in any path field, like menu entries, toolbar buttons, icons, or scripts.
+
+![Use it in menus or scripts](https://user-images.githubusercontent.com/5156977/44345335-02ae5d80-a4ce-11e8-9af5-636811b9c6ad.png)
 
 ## Variables
 
