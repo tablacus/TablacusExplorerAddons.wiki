@@ -64,6 +64,16 @@ menu.cfu
 C:\Program Files
 #EXTIMG:...
 C:\
+#EXTIMG:*.png
+C:\
+#EXTIMG:icon:general,3
+C:\
+#EXTIMG:icon:shell32.dll,31
+C:\
+#EXTIMG:font:Segoe UI Emoji,0x1f383
+C:\
+#EXTIMG:bitmap:ieframe.dll,697,24,0,16
+C:\
 ```
 
 ### Execute
