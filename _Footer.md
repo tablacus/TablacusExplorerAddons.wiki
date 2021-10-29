@@ -1,1 +1,1 @@
-[TE Add-ons in Categories PDF](https://github.com/ccfs/TablacusExplorer/issues/1)
+[TE Add-ons in Categories PDF](https://github.com/ccfs/TablacusExplorer/issues/1) - [ccfs](https://github.com/ccfs)
