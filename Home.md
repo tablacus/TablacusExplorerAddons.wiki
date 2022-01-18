@@ -125,6 +125,7 @@
 * [Tab Drive Name](https://github.com/tablacus/TablacusExplorerAddons/wiki/tabdrivename)
 * [Tab Parent Folder Name](https://github.com/tablacus/TablacusExplorerAddons/wiki/tabparentname)
 * [Name the Tab](https://github.com/tablacus/TablacusExplorerAddons/wiki/tabname)
+* [Fixed Tab Name](https://github.com/tablacus/TablacusExplorerAddons/wiki/fixedtabname)
 * [Tab position](https://github.com/tablacus/TablacusExplorerAddons/wiki/tabposition)
 * [Locked tabs top](https://github.com/tablacus/TablacusExplorerAddons/wiki/lockedtabstop)
 * [New Tab](https://github.com/tablacus/TablacusExplorerAddons/wiki/newtab)
