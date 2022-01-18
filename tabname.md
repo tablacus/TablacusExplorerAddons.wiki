@@ -1,7 +1,12 @@
-# Name the Tab
+# Rename the Tab
+
+Change the tab title name on a per folder basis
 
 ## Function
-- Display a specific name, instead of the folder name, on tab for a specific folder
+- Display a specific name, instead of the folder name, on tab for a specific folder.
+- Names are saved per folder path, so if you navigate away from the current folder you assigned a name in, the name will change.
+- Names will be restored once the path matches a saved folder.
+- For fixed tab names see [Fixed Tab Name](https://github.com/tablacus/TablacusExplorerAddons/wiki/fixedtabname) addon
 
 ## Config file
 - tabname.xml
