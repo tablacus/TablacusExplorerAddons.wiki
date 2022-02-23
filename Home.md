@@ -159,6 +159,7 @@
 ## Image
 * [Preview](https://github.com/tablacus/TablacusExplorerAddons/wiki/preview)
 * [Preview window](https://github.com/tablacus/TablacusExplorerAddons/wiki/previewwindow)
+* [Preview in Background](https://github.com/tablacus/TablacusExplorerAddons/wiki/previewbackground)
 * [Archive image](https://github.com/tablacus/TablacusExplorerAddons/wiki/archiveimage)
 * [Menu Image](https://github.com/tablacus/TablacusExplorerAddons/wiki/menuimage)
 * [Tooltip preview](https://github.com/tablacus/TablacusExplorerAddons/wiki/tooltippreview)
