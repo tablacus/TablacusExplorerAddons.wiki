@@ -4,10 +4,11 @@
 Shared folder tree for all tabs and panes
 
 ## Note
-- To toggle like regular Tree View, use “Add-on Switcher” add-on.
-- To customize the folder tree, choose "Tools > Options > Tree" and "Tools > Options > Tree > Root". Restart TE to take effect.
+- To toggle like regular Tree View, use "Add-on Switcher” add-on.
+- To customize the folder tree, choose *Tools > Options > Tree* and *Tools > Options > Tree > Root*. Restart TE to take effect.
+- _Root _ defines which folders are used at the base of the tree. May contain multiple entries one per line to have a tree with more than one root.
 
-## Simular Add-ons
+## Similar Add-ons
 * [Tree view](https://github.com/tablacus/TablacusExplorerAddons/wiki/treeview)
 
 ---
