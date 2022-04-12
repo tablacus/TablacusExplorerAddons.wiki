@@ -151,6 +151,7 @@
 
 ## Workspaces
 * [Tab groups](https://github.com/tablacus/TablacusExplorerAddons/wiki/tabgroups)
+* [Layout](https://github.com/tablacus/TablacusExplorerAddons/wiki/layout)
 
 ## Links
 * [Folder list menu](https://github.com/tablacus/TablacusExplorerAddons/wiki/folderlistmenu)
