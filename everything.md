@@ -1,3 +1,5 @@
+# Everything
+
 File/folder search using Everything
 
 ## Function
