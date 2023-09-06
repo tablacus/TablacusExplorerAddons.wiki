@@ -1,4 +1,4 @@
-# Single click activate fix
+# Fix Single click activate
 
 ## Function
 
