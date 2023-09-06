@@ -1,6 +1,4 @@
-Editing check box beside each item for selection
-
-Use a check box beside each item for selection
+Use check boxes to select items
 
 ## Note
 1. To use this add-on, you must select “double click to open (single click to select)” in “Folder Options” of Windows control panel. If 
