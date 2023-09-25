@@ -1,10 +1,14 @@
 # Link bar
 ## Function
-Customizable tool bar with drag-and-drop support
+Custom tool bar with button names.
 
 ## Note
-You can add a button by drag-and-drop an object to an empty space of the link bar. The object can be a tab, a folder, a file or a program.
-
+To hide the button names, use [User style sheet](https://github.com/tablacus/TablacusExplorerAddons/wiki/usercss) add-on and enter this:
+```
+.linklabel {
+	display:none;
+}
+```
 ## Config file
 linkbar.xml
 
