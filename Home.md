@@ -236,10 +236,8 @@
 * [To the top in the drag](https://github.com/tablacus/TablacusExplorerAddons/wiki/dragtop)
 * [Drag-and-Drop](https://github.com/tablacus/TablacusExplorerAddons/wiki/dragdrop)
 
-## Fine Tuning
-* [Add-on switcher](https://github.com/tablacus/TablacusExplorerAddons/wiki/addonswitcher)
-
 ## Startup and Settings
+* [Add-on switcher](https://github.com/tablacus/TablacusExplorerAddons/wiki/addonswitcher)
 * [Startup settings](https://github.com/tablacus/TablacusExplorerAddons/wiki/startup)
 * [Restart](https://github.com/tablacus/TablacusExplorerAddons/wiki/restart)
 * [Auto restart](https://github.com/tablacus/TablacusExplorerAddons/wiki/autorestart)
